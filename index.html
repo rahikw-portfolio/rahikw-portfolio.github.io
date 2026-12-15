@@ -1,0 +1,2125 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Rahi Waikar</title>
+<meta name="claude:search" content="Portfolio website of Rahi Waikar, a UX and UI designer. The home page lists four case studies (power tools e-commerce internship project, roadside assistance app, school safety system, handcrafted marketplace brand) with skills, about and contact. Minimal layout with light and dark themes. Also called a UX designer portfolio.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap">
+<style>
+/* Layout concept: one quiet column system, big type, generous space. The only bold move is the hero's "space" word, a pill with a dot that follows the pointer. Case studies use a label-left, content-right grid so long reads stay scannable. */
+:root {
+  --bg: #F5F6F8;
+  --card: #FFFFFF;
+  --ink: #0F1115;
+  --muted: #5C6170;
+  --line: #DCDEE4;
+  --accent: #3340F2;
+  --accent-ink: #FFFFFF;
+  --tint: #E8EAF4;
+  --pe: #FDEBE5; --lv: #EFEBFC; --mt: #E5F5EC; --sk: #E4F0FD; --bt: #FDF6DC;
+  --hand: 'Caveat', 'Bradley Hand', cursive;
+  --display: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif;
+  --body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+:root[data-theme="dark"] {
+  --bg: #0C0D11; --card: #14161C; --ink: #F1F2F5; --muted: #9BA0AF;
+  --line: #262A33; --accent: #8C97FF; --accent-ink: #0C0D11; --tint: #171A25;
+  --pe: #3B2B28; --lv: #292649; --mt: #1D332B; --sk: #1C2E46; --bt: #3B3620;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1rem;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  background: var(--bg); z-index: 30;
+}
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.page { max-width: 1120px; margin: 0 auto; }
+.mono { font-family: var(--mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+/* header */
+header.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: var(--bg);
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  height: 64px; border-bottom: 1px solid var(--line);
+}
+.brand { font-family: var(--display); font-weight: 600; font-size: 1.05rem; letter-spacing: -.01em; }
+nav.main { display: flex; align-items: center; gap: clamp(.9rem, 3vw, 1.75rem); font-size: .92rem; }
+nav.main a { color: var(--muted); transition: color .15s; }
+nav.main a:hover { color: var(--ink); }
+.theme-btn {
+  width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line);
+  background: transparent; color: var(--ink); cursor: pointer; display: grid; place-items: center;
+}
+.theme-btn:hover { border-color: var(--ink); }
+
+/* hero */
+.hero { padding: clamp(3rem, 9vw, 7rem) 0 clamp(2.5rem, 6vw, 4.5rem); }
+.hero h1 {
+  font-family: var(--display); font-weight: 600; margin: 1.25rem 0 0;
+  font-size: clamp(2rem, 5.4vw, 3.75rem); line-height: 1.06; letter-spacing: -.03em;
+  text-wrap: balance; max-width: 20ch;
+}
+.space {
+  position: relative; display: inline-block; padding: 0 .28em; margin: 0 .04em;
+  border: .045em solid var(--ink); border-radius: 999px; line-height: .98;
+}
+.space .w { position: relative; z-index: 1; }
+.space .dot {
+  position: absolute; left: 50%; top: 50%; width: .2em; height: .2em; margin: -.1em 0 0 -.1em;
+  border-radius: 50%; background: var(--accent); z-index: 0;
+}
+@media (prefers-reduced-motion: no-preference) { .space .dot { transition: transform .22s ease-out; } }
+.hero .sub { max-width: 52ch; margin: 2rem 0 0; font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); }
+.cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.25rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: .5rem; padding: .8rem 1.25rem; border-radius: 999px;
+  font-size: .95rem; font-weight: 500; border: 1px solid var(--ink); cursor: pointer;
+  font-family: var(--body); transition: transform .15s, background .15s, color .15s;
+}
+.btn.solid { background: var(--ink); color: var(--bg); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--ink); }
+.btn.solid:hover { transform: translateY(-1px); }
+.tags { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+
+/* sections */
+section.block { padding: clamp(3rem, 7vw, 5.5rem) 0; border-top: 1px solid var(--line); scroll-margin-top: 64px; }
+.head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; }
+h2.title { font-family: var(--display); font-weight: 600; font-size: clamp(1.8rem, 4vw, 2.75rem); letter-spacing: -.025em; line-height: 1.05; margin: 0; }
+
+/* work grid */
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 2.5vw, 2rem); }
+.card { display: block; min-width: 0; }
+.cover {
+  aspect-ratio: 4 / 3; background: var(--tint); border: 1px solid var(--line); border-radius: 14px;
+  overflow: hidden; display: block; max-width: 100%;
+}
+.cover svg, .cover img { width: 100%; height: 100%; display: block; object-fit: cover; }
+@media (prefers-reduced-motion: no-preference) {
+  .cover svg, .cover img { transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+  .card:hover .cover svg, .card:hover .cover img { transform: scale(1.035); }
+}
+.card .meta { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; }
+.card h3 { font-family: var(--display); font-weight: 600; font-size: clamp(1.25rem, 2.2vw, 1.55rem); letter-spacing: -.02em; line-height: 1.15; margin: .35rem 0 .4rem; text-wrap: balance; }
+.card p { margin: 0; color: var(--muted); font-size: .95rem; max-width: 46ch; }
+.card .go { display: inline-block; margin-top: .75rem; font-size: .9rem; font-weight: 500; border-bottom: 1px solid transparent; }
+.card:hover .go { border-bottom-color: var(--ink); }
+.chip { font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; padding: .15rem .5rem; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; }
+
+/* how I work: process path */
+.how-intro { margin: 1rem 0 0; max-width: 52ch; color: var(--muted); font-size: 1.05rem; }
+.flow { --track: 22px; list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; position: relative; }
+.flow::before, .flow::after { content: ''; position: absolute; top: var(--track); left: var(--track); right: calc((100% - 4rem) / 5 - var(--track)); height: 2px; }
+.flow::before { background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 12px); }
+.flow::after { background: linear-gradient(90deg, #3340F2, #E8A317, #E5604D, #7A5AF8, #15A67F); transform-origin: left; }
+.stage { position: relative; min-width: 0; --c: var(--accent); }
+.stage:nth-child(1) { --c: #3340F2; } .stage:nth-child(2) { --c: #D98E0B; } .stage:nth-child(3) { --c: #E5604D; } .stage:nth-child(4) { --c: #7A5AF8; } .stage:nth-child(5) { --c: #15A67F; }
+:root[data-theme="dark"] .stage:nth-child(1) { --c: #8C97FF; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stage:nth-child(1) { --c: #8C97FF; } }
+.node { width: 44px; height: 44px; border-radius: 50%; background: var(--c); color: #fff; display: grid; place-items: center; position: relative; z-index: 1; box-shadow: 0 0 0 7px var(--bg); }
+:root[data-theme="dark"] .stage:nth-child(1) .node { color: #0C0D11; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stage:nth-child(1) .node { color: #0C0D11; } }
+.node svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.scard { margin-top: 1.1rem; height: calc(100% - 44px - 1.1rem); border: 1px solid var(--line); border-radius: 16px; padding: 1.1rem 1.1rem 1.2rem; background: linear-gradient(180deg, color-mix(in srgb, var(--c) 9%, var(--card)), var(--card) 55%); transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
+.scard:hover { transform: translateY(-5px); border-color: var(--c); box-shadow: 0 14px 30px -18px var(--c); }
+.snum { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; color: var(--c); }
+.scard h3 { font-family: var(--display); font-size: 1.35rem; font-weight: 600; letter-spacing: -.02em; margin: .2rem 0 .45rem; }
+.scard p { margin: 0 0 1rem; color: var(--muted); font-size: .9rem; line-height: 1.45; }
+.sk { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0; padding: 0; }
+.sk li { font-size: .78rem; line-height: 1.2; padding: .3rem .6rem; border-radius: 999px; background: color-mix(in srgb, var(--c) 13%, transparent); color: var(--ink); }
+.loop { display: flex; align-items: center; gap: .75rem; margin: 1.75rem 0 0; color: var(--muted); font-size: .95rem; }
+.loop i { font-style: normal; font-size: 1.3rem; color: var(--accent); display: inline-block; }
+.mind { margin-top: 3.25rem; padding-top: 1.5rem; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 1.5rem 2rem; align-items: start; }
+.mind h3 { font-family: var(--display); font-size: 1.35rem; font-weight: 600; letter-spacing: -.02em; margin: .4rem 0 0; }
+.mchips { display: flex; flex-wrap: wrap; gap: .6rem; }
+.mchips span { display: inline-flex; align-items: center; gap: .55rem; padding: .6rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font-family: var(--display); font-weight: 500; font-size: 1.02rem; transition: transform .2s ease, border-color .2s ease; }
+.mchips span::before { content: ''; width: .6rem; height: .6rem; border-radius: 50%; background: var(--d, var(--accent)); }
+.mchips span:hover { transform: translateY(-3px) rotate(-1.5deg); border-color: var(--d, var(--accent)); }
+.mchips span:nth-child(1) { --d: #3340F2; } .mchips span:nth-child(2) { --d: #D98E0B; } .mchips span:nth-child(3) { --d: #E5604D; } .mchips span:nth-child(4) { --d: #7A5AF8; } .mchips span:nth-child(5) { --d: #15A67F; }
+@media (prefers-reduced-motion: no-preference) {
+  .flow.pre::after { transform: scaleX(0); }
+  .flow.pre.in::after { transform: scaleX(1); transition: transform 1.6s cubic-bezier(.6,.1,.2,1); }
+  .flow.pre .stage { opacity: 0; transform: translateY(16px); }
+  .flow.pre.in .stage { opacity: 1; transform: none; transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--i) * 260ms); }
+  .loop.pre i { transform: rotate(0); }
+  .flow.in ~ .loop i { animation: spin 1.2s ease 1.8s 1 both; }
+  @keyframes spin { to { transform: rotate(-360deg); } }
+}
+@media (max-width: 960px) {
+  .flow { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .flow::before, .flow::after { display: none; }
+  .stage:not(:last-child)::before { content: ''; position: absolute; left: 21px; top: 44px; bottom: -1.25rem; width: 2px; background: var(--c); opacity: .55; }
+  .stage { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 1rem; align-items: start; }
+  .scard { margin-top: 0; height: auto; }
+  .mind { grid-template-columns: minmax(0, 1fr); }
+}
+/* approach */
+.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.cols3 h3 { font-family: var(--display); font-size: 1.25rem; font-weight: 600; margin: .4rem 0 1rem; letter-spacing: -.01em; }
+.plain { list-style: none; margin: 0; padding: 0; }
+.plain li { padding: .5rem 0; border-top: 1px solid var(--line); color: var(--ink); font-size: .96rem; }
+.tools { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 2.5rem; align-items: center; }
+.tools .pill { border: 1px solid var(--line); border-radius: 999px; padding: .3rem .85rem; font-size: .88rem; }
+
+/* about */
+.about { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.mono-mark {
+  aspect-ratio: 4 / 5; background: var(--tint); border: 1px solid var(--line); border-radius: 14px;
+  display: grid; place-items: center; font-family: var(--display); font-weight: 600; font-size: clamp(4rem, 12vw, 7rem); letter-spacing: -.04em; color: var(--accent);
+  max-width: 100%;
+}
+.about .txt p { margin: 0 0 1.1rem; max-width: 60ch; font-size: 1.05rem; }
+.about .txt p.big { font-family: var(--display); font-size: clamp(1.4rem, 2.8vw, 2rem); font-weight: 500; line-height: 1.25; letter-spacing: -.02em; text-wrap: balance; max-width: 28ch; }
+
+.portrait { position: relative; width: 100%; max-width: 320px; aspect-ratio: 4 / 5; border-radius: 14px; border: 1px solid var(--line); overflow: hidden; background: var(--tint); }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; display: block; }
+
+/* contact */
+.contact h2 { font-family: var(--display); font-weight: 600; font-size: clamp(2.2rem, 7vw, 4.75rem); letter-spacing: -.035em; line-height: 1; margin: 0 0 2rem; max-width: 14ch; text-wrap: balance; }
+.mail { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+.mail .addr { font-family: var(--mono); font-size: clamp(.95rem, 2.4vw, 1.25rem); overflow-wrap: anywhere; color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--ink) 40%, transparent); text-underline-offset: .28em; text-decoration-thickness: 1px; transition: text-decoration-color .2s, color .2s; }
+.mail .addr:hover, .mail .addr:focus-visible { text-decoration-color: currentColor; color: var(--accent); }
+.links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+footer.foot { padding: 2rem 0 5rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
+
+/* case study */
+.back { display: inline-block; margin: 1.75rem 0 0; font-size: .92rem; color: var(--muted); }
+.back:hover { color: var(--ink); }
+.case-head { padding: 2rem 0 2.5rem; }
+.case-head h1 { font-family: var(--display); font-weight: 600; font-size: clamp(2.2rem, 6.4vw, 4.5rem); line-height: 1.03; letter-spacing: -.03em; margin: .75rem 0 1.25rem; max-width: 18ch; text-wrap: balance; }
+.case-head .lead { font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--muted); max-width: 56ch; margin: 0; }
+.facts-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1.25rem 2rem; padding: 1.5rem 0; margin-top: 2rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.facts-row dt { margin: 0 0 .25rem; }
+.facts-row dd { margin: 0; font-size: .95rem; }
+.ph { color: var(--muted); border-bottom: 1px dashed var(--muted); }
+.case-cover { aspect-ratio: 16 / 8; max-height: 460px; width: 100%; margin: 2.5rem 0 0; background: var(--tint); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.case-cover svg, .case-cover img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.case-cover picture { display: block; width: 100%; height: 100%; }
+.draft-banner { margin-top: 1.5rem; padding: .9rem 1.1rem; border: 1px dashed var(--accent); border-radius: 12px; color: var(--accent); font-size: .92rem; }
+.sec { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 2rem; padding: clamp(2rem, 5vw, 3.25rem) 0; border-top: 1px solid var(--line); }
+.sec > h2 { margin: .25rem 0 0; font-family: var(--mono); font-weight: 500; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); position: sticky; top: 84px; align-self: start; }
+.sec .body { min-width: 0; display: flex; flex-direction: column; gap: 1.4rem; }
+.sec .body p { margin: 0; max-width: 62ch; }
+.sec .body p.big { font-family: var(--display); font-size: clamp(1.4rem, 2.8vw, 2.1rem); font-weight: 500; line-height: 1.2; letter-spacing: -.02em; text-wrap: balance; max-width: 26ch; }
+.sub { margin: 0 0 -.6rem; font-family: var(--mono); font-weight: 500; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.list { margin: 0; padding: 0; list-style: none; max-width: 62ch; }
+.list li { padding: .55rem 0 .55rem 1.4rem; border-top: 1px solid var(--line); position: relative; }
+.list li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent); }
+.mini { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.mini > div { padding: 1.15rem 1.2rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
+.mini h4 { margin: 0 0 .35rem; font-family: var(--display); font-size: 1.1rem; font-weight: 600; letter-spacing: -.01em; }
+.mini p { color: var(--muted); font-size: .94rem; }
+.nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.nums div { border-top: 2px solid var(--ink); padding-top: .75rem; }
+.nums b { display: block; font-family: var(--display); font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 600; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.nums.sm b { font-size: clamp(1.7rem, 3.6vw, 2.4rem); white-space: nowrap; }
+.nums span { display: block; margin-top: .4rem; color: var(--muted); font-size: .9rem; }
+.kv { margin: 0; display: grid; grid-template-columns: minmax(110px, 160px) minmax(0, 1fr); gap: 0; max-width: 66ch; }
+.kv dt, .kv dd { margin: 0; padding: .7rem 0; border-top: 1px solid var(--line); }
+.kv dt { font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: .85rem; }
+.shots { display: grid; gap: 1rem; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); }
+.shot { margin: 0; min-width: 0; }
+.shot .frame {
+  width: 100%; max-width: 100%; border: 1.5px dashed var(--line); border-radius: 12px; background: var(--card);
+  display: grid; place-items: center; text-align: center; padding: 1rem; color: var(--muted); font-size: .85rem;
+}
+.shot .frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; display: block; }
+.shot figcaption { margin-top: .5rem; font-size: .85rem; color: var(--muted); }
+.fig { margin: 0; min-width: 0; position: relative; }
+.fig .pan { border: 1px solid var(--line); border-radius: 12px; background: #fff; overflow: hidden; }
+.fig .pan img { display: block; width: 100%; height: auto; }
+.fig.actual .pan { overflow: auto; max-height: min(78vh, 760px); }
+.fig.actual .pan img { width: var(--w); max-width: none; }
+.fig figcaption { margin-top: .5rem; font-size: .85rem; color: var(--muted); }
+.fig .zoom { position: absolute; z-index: 2; top: .6rem; right: .6rem; font-family: var(--mono); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; padding: .4rem .75rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; }
+.fig .zoom:hover { border-color: var(--accent); color: var(--accent); }
+.fig.actual .zoom { right: 1.6rem; }
+.mini.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mini ul.tiny { margin: .6rem 0 0; padding-left: 1.1rem; color: var(--muted); font-size: .9rem; }
+.mini ul.tiny li { margin: .3rem 0; }
+.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.person { padding: 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; gap: .8rem; min-width: 0; }
+.person .seg { font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.person h4 { margin: 0; font-family: var(--display); font-size: 1.4rem; font-weight: 600; letter-spacing: -.02em; }
+.person .who { margin: 0; color: var(--muted); font-size: .88rem; }
+.person blockquote { margin: 0; padding-left: .9rem; border-left: 2px solid var(--accent); font-size: .95rem; }
+.person ul { margin: 0; padding-left: 1.1rem; font-size: .9rem; }
+.person ul li { margin: .25rem 0; }
+.person .fr { margin: 0; padding-top: .8rem; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
+.prompt { padding: .95rem 1.1rem; border: 1px dashed var(--accent); border-radius: 12px; color: var(--ink); font-size: .94rem; max-width: 62ch; background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.prompt b { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-right: .5rem; }
+.links-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.next { display: block; padding: clamp(2.5rem, 6vw, 4rem) 0; border-top: 1px solid var(--line); }
+.next .t { font-family: var(--display); font-weight: 600; font-size: clamp(1.8rem, 5vw, 3.4rem); letter-spacing: -.03em; line-height: 1.05; margin: .5rem 0 0; text-wrap: balance; }
+.next:hover .t { color: var(--accent); }
+
+/* personas */
+.persona { --pc: #3B6FE0; min-width: 0; background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--pc); border-radius: 16px; overflow: hidden; }
+.persona.amber { --pc: #B7790F; }
+.persona.coral { --pc: #D4482F; }
+.persona.violet { --pc: #6B4FD8; }
+.persona.green { --pc: #2E8B57; }
+.persona .phead { display: flex; align-items: center; gap: 1.1rem; padding: 1.5rem 1.6rem 1.1rem; }
+.persona .pav { flex: none; width: 66px; height: 66px; border-radius: 50%; background: var(--pc); color: #fff; display: grid; place-items: center; font-family: var(--display); font-size: 2rem; font-weight: 600; }
+.persona .pname { margin: .15rem 0 0; font-family: var(--display); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 600; letter-spacing: -.025em; line-height: 1.1; }
+.persona .pmeta { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .7rem 1.5rem; margin: 0; padding: 0 1.6rem 1.3rem; }
+.persona .pmeta dt { font-family: var(--mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.persona .pmeta dd { margin: .1rem 0 0; font-size: .93rem; }
+.persona .pq { margin: 0 1.6rem; padding: 1rem 1.3rem; border-left: 3px solid var(--pc); border-radius: 0 12px 12px 0; background: color-mix(in srgb, var(--pc) 9%, transparent); }
+.swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+.swatches > div { padding: .9rem .9rem 1.1rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; min-width: 0; }
+.swatches .sw { display: block; height: 76px; border-radius: 9px; border: 1px solid var(--line); margin-bottom: .8rem; }
+.swatches h4 { margin: .2rem 0 .1rem; font-family: var(--display); font-size: 1.1rem; font-weight: 600; letter-spacing: -.01em; }
+.swatches code { font-size: .8rem; color: var(--muted); }
+.swatches p { margin: .45rem 0 0; color: var(--muted); font-size: .92rem; }
+.persona .pq p.bio { font-family: inherit; font-size: 1rem; font-weight: 400; line-height: 1.55; letter-spacing: 0; color: var(--ink); }
+.persona .pq .mono, .persona .pins .mono { display: block; margin-bottom: .35rem; }
+.persona .pq p { margin: 0; font-family: var(--display); font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 500; line-height: 1.35; letter-spacing: -.01em; max-width: none; }
+.persona .pcols.g4 { column-width: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.persona .pcols.g4 .pg { margin: 0; }
+@media (max-width: 700px) { .persona .pcols.g4 { grid-template-columns: 1fr; } }
+.persona .pcols { column-width: 260px; column-gap: 1rem; padding: 1.3rem 1.6rem .3rem; }
+.persona .pg { break-inside: avoid; margin: 0 0 1rem; padding: 1rem 1.1rem 1.05rem; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--pc) 4%, var(--card)); }
+.persona .pg h5 { margin: 0 0 .6rem; display: flex; align-items: center; gap: .5rem; font-family: var(--mono); font-size: .72rem; font-weight: 500; letter-spacing: .07em; text-transform: uppercase; color: var(--ink); }
+.persona .pg h5::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--pc); flex: none; }
+.persona .pg ul { margin: 0; padding: 0; list-style: none; font-size: .92rem; }
+.persona .pg li { position: relative; padding: .22rem 0 .22rem 1rem; line-height: 1.45; }
+.persona .pg li::before { content: ""; position: absolute; left: .1rem; top: .78em; width: .3rem; height: .3rem; border-radius: 50%; background: var(--muted); }
+.persona .pg li > b { font-weight: 600; }
+.persona .pg li ul { margin: .15rem 0 .1rem; color: var(--muted); }
+.persona .pg li li { padding-left: .9rem; }
+.persona .pg li li::before { width: .22rem; height: .22rem; opacity: .7; }
+.persona .pg.num { counter-reset: n; }
+.persona .pg.num > ul > li { counter-increment: n; padding-left: 1.7rem; margin-top: .3rem; }
+.persona .pg.num > ul > li::before { content: counter(n); left: 0; top: .3em; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--pc); color: #fff; font-family: var(--mono); font-size: .66rem; display: grid; place-items: center; }
+.persona .pins { margin: .3rem 1.6rem 1.6rem; padding: 1rem 1.3rem; border: 1px solid var(--pc); border-radius: 12px; background: color-mix(in srgb, var(--pc) 12%, var(--card)); }
+.persona .pins p { margin: 0; font-weight: 500; max-width: none; }
+.people-stack { display: flex; flex-direction: column; gap: 1.75rem; min-width: 0; }
+@media (max-width: 820px) {
+  .persona .phead { padding: 1.2rem 1.1rem .9rem; }
+  .persona .pmeta { padding: 0 1.1rem 1.1rem; }
+  .persona .pq { margin: 0 1.1rem; }
+  .persona .pcols { padding: 1.1rem 1.1rem .2rem; }
+  .persona .pins { margin: .2rem 1.1rem 1.2rem; }
+}
+
+/* svg cover vocabulary */
+.ln { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.lnd { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 3 6; opacity: .55; }
+.sf { fill: var(--card); stroke: var(--ink); stroke-width: 1.5; }
+.ac { fill: var(--accent); }
+.acs { fill: none; stroke: var(--accent); stroke-width: 9; stroke-linecap: round; }
+.mu { fill: var(--line); }
+.tx { fill: var(--ink); font-family: var(--mono); }
+
+
+@media (max-width: 820px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .cols3 { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+  .about { grid-template-columns: minmax(0, 1fr); }
+  .portrait { max-width: 280px; min-height: 0; aspect-ratio: 1 / 1; }
+  .sec { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .sec > h2 { position: static; }
+  .shots { grid-template-columns: minmax(0, 1fr); }
+  .mini.two { grid-template-columns: minmax(0, 1fr); }
+  .case-cover { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 420px) {
+  nav.main .hide-s { display: none; }
+}
+
+/* ---------- personal + pastel layer ---------- */
+.brand { display: inline-flex; align-items: center; gap: .55rem; }
+.logo { position: relative; display: inline-block; width: 26px; height: 16px; }
+.logo::before, .logo::after { content: ''; position: absolute; top: 0; width: 16px; height: 16px; border-radius: 50%; }
+.logo::before { left: 0; background: #F7B7A3; }
+.logo::after { left: 10px; background: #BFB5F5; mix-blend-mode: normal; opacity: .92; }
+.hl { background: linear-gradient(transparent 60%, var(--hb, var(--bt)) 60% 92%, transparent 92%); color: inherit; padding: 0 .08em; margin: 0 -.04em; }
+h2.title { align-self: flex-start; }
+h2.title .hl { padding: 0 .1em; margin: 0 -.1em; }
+#work { --hb: var(--bt); } #skills { --hb: var(--mt); } #about { --hb: var(--pe); } #contact { --hb: var(--bt); }
+
+/* hero */
+.hello { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .5rem .9rem; }
+.hello b { display: inline-flex; align-items: center; gap: .45rem; font-weight: 500; font-size: .95rem; padding: .35rem .9rem .35rem .7rem; border-radius: 999px; background: var(--bt); }
+.wave { display: inline-block; font-style: normal; transform-origin: 70% 80%; }
+@media (prefers-reduced-motion: no-preference) { .wave { animation: wave 2.4s ease-in-out 1s 2; } @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30% { transform: rotate(16deg); } 20%, 40% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } } }
+.hero { position: relative; }
+.space { background: var(--lv); border-color: var(--ink); }
+.hero .sub { font-family: var(--body); font-weight: 400; letter-spacing: 0; text-transform: none; font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.55; }
+.tags .mono { color: var(--ink); background: var(--pb, var(--bt)); padding: .3rem .8rem; border-radius: 999px; }
+.tags .mono:nth-child(1) { --pb: var(--pe); } .tags .mono:nth-child(2) { --pb: var(--mt); } .tags .mono:nth-child(3) { --pb: var(--lv); } .tags .mono:nth-child(4) { --pb: var(--sk); } .tags .mono:nth-child(5) { --pb: var(--bt); }
+.board { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 2.25rem; }
+.arch { width: 86px; height: 104px; border-radius: 999px 999px 18px 18px; background: var(--lv); padding: 6px; flex: none; }
+.arch .in { display: block; width: 100%; height: 100%; border-radius: 999px 999px 12px 12px; overflow: hidden; position: relative; }
+.arch img { position: absolute; width: 136%; height: auto; max-width: none; left: -33.5%; top: -8.5%; display: block; }
+.stk { display: inline-block; white-space: nowrap; width: max-content; padding: .4rem .75rem; border-radius: 14px; background: var(--pb); font-family: var(--display); font-weight: 500; font-size: .85rem; letter-spacing: -.005em; transform: rotate(var(--r, 0deg)); box-shadow: 0 8px 14px -10px rgba(15,17,21,.45), inset 0 0 0 1px color-mix(in srgb, var(--ink) 9%, transparent); user-select: none; -webkit-user-select: none; touch-action: none; }
+.stk.s1 { --pb: var(--bt); --r: -5deg; } .stk.s2 { --pb: var(--mt); --r: 4deg; } .stk.s3 { --pb: var(--pe); --r: -3deg; } .stk.s4 { --pb: var(--lv); --r: 5deg; } .stk.s5 { --pb: var(--sk); --r: -4deg; }
+.note { display: none; font-family: var(--hand); font-size: 1.35rem; color: var(--muted); transform: rotate(-4deg); }
+@media (min-width: 1180px) {
+  .board { position: absolute; right: 0; top: 3rem; width: 330px; height: 480px; margin: 0; display: block; pointer-events: none; }
+  .arch { position: absolute; left: 62px; top: 22px; width: 196px; height: 244px; padding: 9px; border-radius: 999px 999px 26px 26px; }
+  .arch .in { border-radius: 999px 999px 18px 18px; }
+  .stk { position: absolute; pointer-events: auto; cursor: grab; font-size: .88rem; padding: .45rem .8rem; transition: box-shadow .2s, transform .2s; }
+  .stk:hover { transform: rotate(0deg) translateY(-3px); box-shadow: 0 14px 18px -12px rgba(15,17,21,.5), inset 0 0 0 1px color-mix(in srgb, var(--ink) 9%, transparent); }
+  .stk.drag { cursor: grabbing; transform: rotate(0deg) scale(1.05); }
+  .stk.s1 { left: -34px; top: 270px; } .stk.s2 { right: -8px; top: 258px; } .stk.s3 { left: 8px; top: 320px; } .stk.s4 { right: -14px; top: 312px; } .stk.s5 { left: 70px; top: 368px; }
+  .note { display: block; position: absolute; left: 92px; top: 416px; }
+}
+
+/* work cards */
+
+/* how I work */
+.mchips span { background: var(--pb, var(--card)); border-color: transparent; }
+.mchips span:nth-child(1) { --pb: var(--sk); } .mchips span:nth-child(2) { --pb: var(--bt); } .mchips span:nth-child(3) { --pb: var(--pe); } .mchips span:nth-child(4) { --pb: var(--lv); } .mchips span:nth-child(5) { --pb: var(--mt); }
+.tools .pill { border-color: transparent; background: var(--pb); color: var(--ink); }
+.tools .pill:nth-of-type(5n+2) { --pb: var(--pe); } .tools .pill:nth-of-type(5n+3) { --pb: var(--lv); } .tools .pill:nth-of-type(5n+4) { --pb: var(--mt); } .tools .pill:nth-of-type(5n+5) { --pb: var(--sk); } .tools .pill:nth-of-type(5n+1) { --pb: var(--bt); }
+
+/* about */
+.pwrap { position: relative; padding-bottom: 2.6rem; max-width: 320px; }
+.portrait { border-color: transparent; box-shadow: 10px 10px 0 var(--lv); }
+.scribble { position: absolute; left: 1.2rem; bottom: 0; font-family: var(--hand); font-size: 1.7rem; line-height: 1; color: var(--muted); transform: rotate(-3deg); }
+.about .txt .mono { background: var(--pe); color: var(--ink); padding: .12rem .65rem; border-radius: 999px; }
+
+/* contact */
+section.block.contact { background: var(--lv); border-top: 0; border-radius: 28px; padding: clamp(2rem, 6vw, 4.25rem); margin: clamp(2rem, 5vw, 3.5rem) 0; position: relative; }
+.contact > .mono { color: var(--ink); opacity: .7; }
+.contact .btn.ghost { border-color: color-mix(in srgb, var(--ink) 28%, transparent); }
+.contact .btn.ghost:hover { border-color: var(--ink); }
+.contact .scribble { left: auto; right: clamp(1.25rem, 5vw, 3.5rem); top: clamp(1.25rem, 4vw, 2.5rem); bottom: auto; transform: rotate(6deg); font-size: 2rem; color: var(--ink); opacity: .7; }
+.foot .hand { font-family: var(--hand); font-size: 1.25rem; color: var(--muted); line-height: 1; }
+
+/* case studies */
+.case-head > .mono:first-child { display: inline-block; background: var(--bt); color: var(--ink); padding: .2rem .75rem; border-radius: 999px; }
+.mini > div:nth-child(5n+1) { background: color-mix(in srgb, var(--pe) 40%, var(--card)); }
+.mini > div:nth-child(5n+2) { background: color-mix(in srgb, var(--mt) 40%, var(--card)); }
+.mini > div:nth-child(5n+3) { background: color-mix(in srgb, var(--lv) 40%, var(--card)); }
+.mini > div:nth-child(5n+4) { background: color-mix(in srgb, var(--sk) 40%, var(--card)); }
+.mini > div:nth-child(5n+5) { background: color-mix(in srgb, var(--bt) 40%, var(--card)); }
+.nums div:nth-child(4n+1) { border-top-color: #E8A08A; } .nums div:nth-child(4n+2) { border-top-color: #8FD1B2; } .nums div:nth-child(4n+3) { border-top-color: #A99CF0; } .nums div:nth-child(4n+4) { border-top-color: #8FBDEB; }
+@media (max-width: 820px) { .pwrap { max-width: 280px; } }
+
+/* ---------- mobile polish ---------- */
+.lb { position: fixed; inset: 0; z-index: 60; background: var(--bg); display: flex; flex-direction: column; }
+.lb .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: calc(10px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); border-bottom: 1px solid var(--line); }
+.lb .bar span { font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.lb .bar button { font-family: var(--body); font-size: .95rem; font-weight: 500; min-height: 44px; padding: 0 1.2rem; border-radius: 999px; border: 1px solid var(--ink); background: var(--ink); color: var(--bg); cursor: pointer; }
+.lb .sc { flex: 1; min-height: 0; overflow: auto; background: #fff; touch-action: pan-x pan-y pinch-zoom; -webkit-overflow-scrolling: touch; }
+.lb .sc img { display: block; width: var(--w); max-width: none; height: auto; cursor: zoom-out; }
+.lb .sc img.fit { width: 100%; max-width: 100%; cursor: zoom-in; }
+.fig:has(.zoom) .pan img { cursor: zoom-in; }
+@media (max-width: 820px) {
+  .fig .pan img { cursor: zoom-in; }
+  .fig .zoom { padding: .6rem 1rem; min-height: 40px; }
+  nav.main { gap: .3rem; }
+  nav.main a:not(.btn) { padding: .75rem .4rem; }
+  .theme-btn { width: 40px; height: 40px; margin-left: .2rem; }
+  .back { padding: .75rem 0; margin-top: .25rem; }
+  .foot a { padding: .6rem 0; }
+  .card .go { padding: .5rem 0; margin-top: .25rem; }
+  .hero { padding-top: 2.25rem; }
+  .board { margin-top: 1.75rem; }
+  .stk { font-size: .85rem; }
+  section.block.contact { border-radius: 22px; }
+  .contact .scribble { position: static; display: block; transform: rotate(-3deg); margin-bottom: .5rem; font-size: 1.7rem; }
+  .btn { min-height: 44px; }
+}
+
+/* micro-interactions: subtle, motion-safe */
+@media (prefers-reduced-motion: no-preference) {
+  nav.main a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: color .15s, background-size .25s ease; }
+  nav.main a:hover { background-size: 100% 1px; }
+  .btn:active { transform: scale(.98); }
+  .btn.solid:hover { box-shadow: 0 6px 16px -8px color-mix(in srgb, var(--ink) 55%, transparent); }
+  .btn { transition: transform .15s, background .15s, color .15s, box-shadow .2s, border-color .15s; }
+  .tools .pill { transition: transform .2s ease; }
+  .tools .pill:hover { transform: translateY(-2px); }
+  .mini > div { transition: transform .22s ease, border-color .22s ease; }
+  .mini > div:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  .persona .pav { transition: transform .3s cubic-bezier(.3,1.4,.5,1); }
+  .persona:hover .pav { transform: rotate(-6deg) scale(1.06); }
+  .fig .pan { transition: box-shadow .25s ease, border-color .25s ease; }
+  .fig:hover .pan { box-shadow: 0 10px 28px -16px rgba(0,0,0,.28); border-color: color-mix(in srgb, var(--ink) 22%, var(--line)); }
+  .fig .zoom { transition: border-color .15s, color .15s, transform .15s; }
+  .fig .zoom:hover { transform: translateY(-1px); }
+  .next .t { display: inline-block; transition: transform .3s cubic-bezier(.2,.7,.2,1), color .2s; }
+  .next:hover .t { transform: translateX(8px); }
+  .back { display: inline-block; transition: transform .2s ease, color .15s; }
+  .back:hover { transform: translateX(-3px); }
+  .theme-btn svg { transition: transform .5s cubic-bezier(.3,1.2,.4,1); }
+  .theme-btn:hover svg { transform: rotate(40deg); }
+  .theme-btn.spin svg { transform: rotate(180deg); }
+  .card h3 { transition: transform .25s ease; }
+  .card:hover h3 { transform: translateX(3px); }
+  html.rv-on .rv { opacity: 0; transform: translateY(10px); }
+  html.rv-on .rv.in { opacity: 1; transform: none; transition: opacity .55s ease, transform .55s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+  #prog { position: fixed; left: 0; top: 0; height: 2px; width: 100%; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); z-index: 70; pointer-events: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portrait { transition: transform .35s cubic-bezier(.2,.8,.3,1), box-shadow .35s cubic-bezier(.2,.8,.3,1); }
+  .portrait img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .scribble { transition: transform .35s cubic-bezier(.3,1.3,.5,1), color .2s; }
+  .pwrap:hover .portrait { transform: translate(-3px, -3px) rotate(-.6deg); box-shadow: 14px 14px 0 var(--lv); }
+  .pwrap:hover .portrait img { transform: scale(1.035); }
+  .pwrap:hover .scribble { transform: rotate(-5deg) translateX(6px); color: var(--ink); }
+}
+.list a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 500; }
+.list a:hover { color: var(--accent); }
+</style>
+
+<div class="page" id="app"></div>
+
+<script>
+/* ---------- content ---------- */
+var EMAIL = 'rahiwaikar03@gmail.com';
+var LINKEDIN = 'https://www.linkedin.com/in/rahi-waikar-2853932b1/';
+var RESUME = 'https://drive.google.com/drive/u/0/folders/13clIdE4LZavn7FmJeUXoGm1nSIWPmPrq';
+
+var covers = {
+  internship: '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect x="82" y="58" width="236" height="184" rx="12" class="sf"/><line x1="82" y1="86" x2="318" y2="86" class="ln"/><circle cx="100" cy="72" r="4" class="ac"/><circle cx="114" cy="72" r="4" class="mu"/><circle cx="128" cy="72" r="4" class="mu"/><rect x="82" y="86" width="56" height="156" class="mu" opacity=".5"/><rect x="154" y="102" width="92" height="12" rx="6" class="mu"/><rect x="154" y="126" width="148" height="52" rx="8" class="ac"/><rect x="154" y="192" width="64" height="36" rx="8" class="mu"/><rect x="230" y="192" width="72" height="36" rx="8" class="mu"/></svg>',
+  rsa: '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><path d="M130 300 L186 92 M270 300 L214 92" class="ln"/><path d="M200 300 L200 112" class="lnd"/><circle cx="200" cy="70" r="46" class="lnd"/><circle cx="200" cy="70" r="15" class="ac"/><circle cx="200" cy="70" r="5" fill="var(--card)"/><rect x="262" y="38" width="86" height="30" rx="15" class="sf"/><circle cx="278" cy="53" r="5" class="ac"/><rect x="290" y="50" width="46" height="6" rx="3" class="mu"/></svg>',
+  school: '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><circle cx="200" cy="150" r="40" class="ln"/><circle cx="200" cy="150" r="80" class="lnd"/><circle cx="200" cy="150" r="120" class="lnd"/><circle cx="200" cy="150" r="11" class="ac"/><circle cx="240" cy="150" r="5" class="sf"/><circle cx="143" cy="93" r="5" class="sf"/><circle cx="290" cy="105" r="5" class="ac"/><circle cx="118" cy="190" r="5" class="sf"/><circle cx="262" cy="232" r="5" class="sf"/><rect x="262" y="52" width="96" height="40" rx="10" class="sf"/><rect x="262" y="52" width="6" height="40" rx="3" class="ac"/><rect x="278" y="62" width="62" height="6" rx="3" class="mu"/><rect x="278" y="74" width="40" height="6" rx="3" class="mu"/></svg>',
+  indieink: '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect x="118" y="62" width="150" height="180" rx="10" class="sf" transform="rotate(-9 193 152)"/><rect x="132" y="56" width="150" height="180" rx="10" class="ac" transform="rotate(3 207 146)"/><rect x="146" y="60" width="150" height="180" rx="10" class="sf" transform="rotate(-1 221 150)"/><circle cx="260" cy="104" r="24" class="lnd"/><circle cx="260" cy="104" r="7" class="ac"/><rect x="164" y="98" width="62" height="8" rx="4" class="mu"/><rect x="164" y="116" width="40" height="8" rx="4" class="mu"/><rect x="164" y="190" width="104" height="6" rx="3" class="mu"/><rect x="164" y="204" width="76" height="6" rx="3" class="mu"/></svg>'
+};
+
+function F(n, iw, ih, w, alt, cap) { return { fig: { src: 'case/rsa/' + n + '.webp', iw: iw, ih: ih, w: w, alt: alt, cap: cap } }; }
+var projects = [
+  {
+    id: 'internship', coverImg: { card: 'case/internship/cover4-card.webp', wide: 'case/internship/cover4-wide.webp', alt: 'K-Nest e-commerce homepage shown on a laptop' }, title: 'K-Nest: One Website, Three Buyers', cat: 'Internship · E-commerce UX',
+    desc: 'An e-commerce website for a power tools brand, from market research and competitor audits to personas, information architecture and a clickable prototype.',
+    lead: 'Designing an e-commerce website for a power tools brand that serves weekend DIYers, wholesale distributors and industrial buyers, from market research to a clickable prototype.',
+    meta: [['Role', 'UX research, IA, UI design'], ['Context', 'Internship project'], ['Duration', '2 months, May 25 to July 25, 2026'], ['Platform', 'E-commerce website'], ['Tools', 'Figma, FigJam, Claude']],
+    links: [{ t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/1c1PSxnXm3tlVd4zGZrgdr/KPT?node-id=118-4501&p=f&viewport=-265%2C161%2C0.06&t=fsvQg7MRy4EluJxQ-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=118%3A4501&page-id=14%3A14' }],
+    sections: [
+      { t: 'Overview', b: [
+        { p: 'For my internship I designed the e-commerce experience for K-Nest Power Tools, a brand selling power tools, hand tools, measuring tools and accessories. I took it through the full UX process: market research, competitor analysis and audits, audience matrix and personas, information architecture, user flow and a clickable Figma prototype.' },
+        { nums: [
+          { n: '6', l: 'competitors analysed' },
+          { n: '46', l: 'audit pain points logged' },
+          { n: '3', l: 'buyer personas' },
+          { n: '5', l: 'market reports reviewed' }
+        ] }
+      ] },
+      { t: 'Problem', b: [
+        { big: 'Power tool websites are built around specs, not around the people buying.' },
+        { p: 'Both audits showed the same pattern: strong brands wrapped in catalogue-style sites. Pages lead with specifications, finding the right tool is manual, and nothing changes depending on whether the visitor is a first-time DIYer, a wholesale distributor or a factory procurement manager.' },
+        { p: 'The challenge was one site for three very different buyers.' },
+        { cards: [
+          { t: 'DIY users (B2C)', d: 'Urban hobbyists and home renovators. Mobile-first, looking for inspiration, validation and ease.' },
+          { t: 'Distributors (B2B)', d: 'Wholesale hardware merchants working in a noisy market. They want speed, healthy margins and predictability.' },
+          { t: 'Industrialists (B2B)', d: 'Procurement managers for factories and sites. They want reliability, safety and compliance.' }
+        ] }
+      ] },
+      { t: 'Market', b: [
+        { big: 'A fast-growing market that is going cordless and going DIY.' },
+        { p: 'I started with secondary research on the Indian power tools market, to understand the size of the opportunity and what is driving demand.' },
+        { sm: true, nums: [
+          { n: '$1.1–1.9B', l: 'market value, 2025–26' },
+          { n: '$3.5–4.2B', l: 'projected by 2033–34' },
+          { n: '7–9.1%', l: 'estimated annual growth' },
+          { n: '56–58%', l: 'revenue share of electric tools' }
+        ] },
+        { ul: [
+          'Cordless is the fastest-growing segment, while corded tools still hold heavy-duty industrial work.',
+          'Drills are the largest and fastest-growing category, with grinders and sanders second.',
+          'Urban DIY is rising: scarce, unreliable technicians push homeowners towards self-reliance.',
+          'Buyers are price-sensitive and quality rules (BIS, QCOs) are tightening, so trust and certification matter.'
+        ] },
+        { fig: { src: 'case/internship/research.webp', iw: 2800, ih: 2404, w: 2000, alt: 'Secondary research board covering the Indian power tools market: a metrics table, five source links, and notes on market size, segments, drivers and challenges', cap: 'Secondary research board: market metrics, segment analysis, key drivers, challenges and the five sources.' } },
+        { p: 'Sources: The Report Cubes, Ken Research, IMARC Group, MarketsandData and Maximize Market Research.' }
+      ] },
+      { t: 'Competitors', b: [
+        { p: 'I compared six brands (Bosch, Makita, DEWALT, HiKOKI, Hilti and Stanley) on their category, products, audience, UI and UX strengths and weaknesses, and overall digital personality. Bosch and Makita, marked with a star, went forward to a full audit.' },
+        { fig: { src: 'case/internship/competitors.webp', iw: 2400, ih: 1633, w: 2000, alt: 'Competitor analysis table comparing Bosch, Makita, DEWALT, HiKOKI, Hilti and Stanley across industry, products, audience, UI and UX strengths and weaknesses, and digital personality', cap: 'Competitor analysis across six brands. Bosch and Makita are starred for the deeper audit.' } },
+        { big: 'The strong brands were hard to use, and the simple ones felt flat.' },
+        { p: 'Bosch, DEWALT and Hilti have powerful identities but dense or heavy interfaces. Makita, HiKOKI and Stanley are easier to browse but feel dated or generic. None combined a premium feel with an approachable experience for beginners. That became the gap to design for.' }
+      ] },
+      { t: 'Competitors’ interface audit', b: [
+        { p: 'To see it first-hand, I audited the two starred brands page by page: navigation, footer, home page, category and product pages. I then walked the path from home page to product, and for Bosch all the way through cart and checkout, logging every friction point as a sticky note.' },
+        { fig: { src: 'case/internship/bosch.webp', iw: 3400, ih: 3012, w: 2200, alt: 'Bosch website audit board: screens of the purchase flow from home page to checkout, with pink sticky notes listing pain points', cap: 'Bosch audit: two purchase paths, one through Tools and one through Accessories to cart and checkout, with the pain points I found.' } },
+        { fig: { src: 'case/internship/makita.webp', iw: 3400, ih: 1820, w: 2400, alt: 'Makita website audit board: navigation, footer, newsletter, services, promotions and about pages, the path from home page to product details, and pink sticky notes listing pain points', cap: 'Makita audit: the site pages and the path from home page to product details. Its site works more like a catalogue and dealer network than a store.' } },
+        { h: 'Pain points, grouped' },
+        { themes: [
+          { t: 'Too technical, too early', i: ['Spec-heavy product pages and cards intimidate non-technical users', 'Technical depth appears before emotional value', 'The product ecosystem is hard for beginners to understand'] },
+          { t: 'No guided discovery', i: ['No “find the right tool” journey', 'No workflow-based journeys or beginner and professional paths', 'Too many layers and clicks before reaching products, and basic search'] },
+          { t: 'Weak hierarchy and CTAs', i: ['Crowded header with generic labels', 'Search overpowers product discovery', 'Vague CTAs like “Find out more”, and inconsistent price and availability', 'Dealer locator is useful but easy to miss'] },
+          { t: 'Static and dated', i: ['No motion or modern interaction', 'Outdated components and inconsistent icon weight', 'Repetitive product grids that tire long browsing', 'Hero banners read like catalogue promotions, not brand moments'] }
+        ] },
+        { big: 'So the new site leads with the job to be done, then the spec.' }
+      ] },
+      { t: 'Audience', b: [
+        { p: 'I mapped the three segments across their environment, device, mindset and tech literacy. The contrast is the point: a DIYer on a phone at home, a distributor multitasking in a dusty market, and a procurement manager moving between a head office and a factory floor.' },
+        { fig: { src: 'case/internship/audience.webp', iw: 1728, ih: 1712, alt: 'Target audience matrix comparing DIY users, distributors and industrialists across physical environment, primary device, mindset and goal, and tech literacy', cap: 'Target audience matrix: environment and special needs for each segment.' } },
+        { h: 'Personas' },
+        { personas: [
+          {
+            "tone": "amber",
+            "role": "The Aspirant DIYer (B2C)",
+            "name": "Kabir",
+            "qlabel": "Quote",
+            "meta": [
+              [
+                "Age",
+                "31 years"
+              ],
+              [
+                "Location",
+                "Indiranagar, Bengaluru"
+              ],
+              [
+                "Occupation",
+                "Senior UX copywriter at a tech company"
+              ],
+              [
+                "Tech literacy",
+                "High; daily user of premium consumer apps (Swiggy, Amazon, Myntra)"
+              ]
+            ],
+            "quote": "I want to safely complete my home projects over the weekend without waiting around for unreliable local technicians.",
+            "groups": [
+              {
+                "t": "Physical and digital environment",
+                "i": [
+                  [
+                    "Context",
+                    "Kabir lives in a quiet, modern 2BHK apartment. He has picked up woodworking and balcony gardening as weekend hobbies to unplug from screen fatigue."
+                  ],
+                  [
+                    "Device choice",
+                    "Heavily mobile-first. He discovers projects on Instagram Reels and watches step-by-step YouTube tutorials inside his apartment while trying out the tools."
+                  ]
+                ]
+              },
+              {
+                "t": "Core needs and requirements",
+                "i": [
+                  [
+                    "Safety over specification",
+                    "Technical jargon like “800W motor” or “no-load speed” means little to him. He needs the website to translate these features into clear, functional benefits (e.g. “Perfect for drilling cleanly into concrete apartment walls”)."
+                  ],
+                  [
+                    "Curated product bundles",
+                    "He doesn’t know which drill bit matches which wall anchor. He prefers pre-bundled “Starter Kits” with a cordless drilling machine, safety goggles, gloves and a multi-surface bit set in a single click."
+                  ],
+                  [
+                    "Visual trust markers",
+                    "Terrified of buying an unsafe, low-quality knockoff, he looks for explicit signs of reliability, such as prominent ISI/BIS certification badges and video-based tool walkthroughs."
+                  ]
+                ]
+              },
+              {
+                "t": "Key website friction points (what to avoid)",
+                "i": [
+                  "Dense tables full of industrial engineering metrics that cause choice paralysis",
+                  "No home delivery estimate via pincode input, or no immediate mobile payment options like UPI (GPay/PhonePe)"
+                ]
+              }
+            ]
+          },
+          {
+            "tone": "violet",
+            "role": "The High-Velocity Distributor (B2B)",
+            "name": "Rajesh",
+            "qlabel": "Quote",
+            "meta": [
+              [
+                "Age",
+                "46 years"
+              ],
+              [
+                "Location",
+                "Lohar Chawl, Mumbai"
+              ],
+              [
+                "Occupation",
+                "Proprietor of Chawla Hardware & Electricals (wholesale hub)"
+              ],
+              [
+                "Tech literacy",
+                "High familiarity with legacy systems; uses a localised desktop accounting ERP (like Tally) and coordinates deliveries continuously over WhatsApp"
+              ]
+            ],
+            "quote": "Time is literally money. I don’t care how pretty your website looks - I just need to place my bulk orders in under 60 seconds between handling shop customers.",
+            "groups": [
+              {
+                "t": "Physical and digital environment",
+                "i": [
+                  [
+                    "Context",
+                    "Rajesh operates out of a highly chaotic, dusty and noisy wholesale market. He is constantly interrupted by walk-in sub-dealers, local labourers and delivery truck drivers."
+                  ],
+                  [
+                    "Device choice",
+                    "Toggles rapidly between a budget Android smartphone and a dusty, stationary desktop monitor behind his billing counter."
+                  ]
+                ]
+              },
+              {
+                "t": "Core needs and requirements",
+                "i": [
+                  [
+                    "High-density “Quick Order” grid",
+                    "He bypasses individual product landing pages. He needs a spreadsheet-style bulk order matrix where he can type a model code (e.g. “M-Angle-100”), type the number of boxes, hit Tab, and add it to the cart instantly."
+                  ],
+                  [
+                    "Live inventory and credit ledger",
+                    "An immediate, clear view of his brand credit balance, pending wholesale invoices and live warehouse stock levels, before he promises delivery dates to his own local retail clients."
+                  ],
+                  [
+                    "Automatic GST extraction",
+                    "A prominent, sticky GSTIN entry box at checkout that automatically saves his business tax parameters for effortless input tax credit filing."
+                  ]
+                ]
+              },
+              {
+                "t": "Key website friction points (what to avoid)",
+                "i": [
+                  "Slow-loading pages with massive, high-definition promotional lifestyle photos that eat up mobile data or freeze on old desktop browsers",
+                  "Hiding volume-based tier discounts, or forcing him through an e-commerce checkout flow built for a retail consumer"
+                ]
+              }
+            ]
+          },
+          {
+            "tone": "green",
+            "role": "The Compliance-Driven Industrialist (B2B)",
+            "name": "Ananya",
+            "qlabel": "Quote",
+            "meta": [
+              [
+                "Age",
+                "39 years"
+              ],
+              [
+                "Location",
+                "Chakan Industrial Area, Pune"
+              ],
+              [
+                "Occupation",
+                "Head of institutional procurement for a mid-tier automotive tier-1 manufacturing plant"
+              ],
+              [
+                "Tech literacy",
+                "Moderate to high; uses complex corporate procurement systems (like SAP Ariba) and communicates mainly through structured emails and formal PDFs"
+              ]
+            ],
+            "quote": "A single machine failure can halt an entire production shift. I need certified, uncompromised tool reliability and structured corporate documentation.",
+            "groups": [
+              {
+                "t": "Physical and digital environment",
+                "i": [
+                  [
+                    "Context",
+                    "Ananya splits her working hours between a quiet, structured corporate head office and a loud, rugged manufacturing shop floor where components are actively fabricated."
+                  ],
+                  [
+                    "Device choice",
+                    "Desktop-heavy for reviewing technical compliance and running financial audits, but relies on her mobile phone to cross-check real-time freight and delivery updates on site."
+                  ]
+                ]
+              },
+              {
+                "t": "Core needs and requirements",
+                "i": [
+                  [
+                    "Downloadable technical compliance",
+                    "Her internal quality control team requires exact documentation. Every tool entry must have clear download buttons for BIS/ISI certification papers, safety datasheets (MSDS) and highly granular engineering diagrams."
+                  ],
+                  [
+                    "“Request for Quote” (RFQ) engine",
+                    "Corporate guidelines prevent her paying instantly by company card. She needs to select 50 industrial grinders and click a button to generate a formal, print-ready PDF price quotation, so the paperwork can go through internal finance channels for approval."
+                  ],
+                  [
+                    "Post-purchase asset management",
+                    "A dedicated corporate dashboard to track active machine warranties, look up original spare part numbers (like replacement carbon brushes) and request on-site servicing to maximise uptime."
+                  ]
+                ]
+              },
+              {
+                "t": "Key website friction points (what to avoid)",
+                "i": [
+                  "A complete lack of official, formal technical documentation, or hidden B2B pricing tiers",
+                  "No clear information on original warranty structures, service network locations or tool replacement turnaround times across India"
+                ]
+              }
+            ]
+          }
+        ] }
+      ] },
+      { t: 'Information architecture', b: [
+        { p: 'The site map is organised around how people shop, not how the catalogue is filed. There are eight top-level areas (Home, Power Tools, Hand Tools, Measuring Tools, Accessories, Services & Support, About Us and My Account) plus the cart, checkout and order tracking flow.' },
+        { fig: { src: 'case/internship/ia.webp', iw: 3200, ih: 3291, w: 1900, alt: 'Information architecture tree for the e-commerce website with eight top-level areas and the cart, checkout and track order flow', cap: 'Information architecture: eight top-level areas and the e-commerce flow.' } },
+        { h: 'How the research shaped the structure' },
+        { cards: [
+          { t: 'Start from the task', d: 'Home offers six task entries (wood, metal, construction, home repairs, automotive, plumbing), and the Power Tools listing ends with a tool recommendation prompt. Beginners start from the job, not the model number.' },
+          { t: 'A clearer range', d: 'Elite, Pro and Max series, plus filters for tool type, power (corded or cordless), availability and rating, make the range easier to compare.' },
+          { t: 'Learning Hub', d: 'Tool guides, safety guides, product comparisons, maintenance tips and video tutorials answer the “can I do this safely?” question for DIYers.' },
+          { t: 'A way in for B2B', d: 'Industrial Solutions (construction, manufacturing, workshop, infrastructure), a custom solution prompt and a “Become a partner” path give business buyers their own route.' },
+          { t: 'Trust built in', d: 'A “Why K-Nest” section covers industrial-grade engineering, a nationwide service network, genuine spare parts and warranty support. Certifications and manuals sit in About and Support.' },
+          { t: 'After the sale', d: 'Registered products, warranty claims and support tickets live in My Account, with service requests, spare parts and a dealer locator under Services & Support.' }
+        ] }
+      ] },
+      { t: 'User flow', b: [
+        { p: 'The purchase journey runs from the home page to a delivered order. It covers guest checkout, two delivery options, six payment methods and a recovery path when a payment fails.' },
+        { fig: { src: 'case/internship/flow.webp', iw: 3600, ih: 1716, w: 2400, alt: 'Purchase user flow from the home page through product listings, product details, cart, checkout, payment and order tracking to delivery', cap: 'Purchase user flow: home page to delivered order.' } },
+        { ul: [
+          'Delivery estimate, stock, warranty and ratings are checked on the product page, and the cart shows subtotal, shipping, taxes and total before checkout.',
+          'After “Add to cart”, a mini cart lets people keep shopping or go straight to the cart.',
+          'Guest checkout sits next to login, so first-time buyers are not forced to register.',
+          'Payment covers UPI, credit and debit cards, net banking, wallets and cash on delivery.',
+          'A failed payment loops back to retry or change method instead of ending the order.',
+          'The confirmation shows order ID, payment status, estimated delivery, invoice download and tracking.'
+        ] }
+      ] },
+      { t: 'Prototype', b: [
+        { p: 'The Figma prototype brings the structure and flow together. Open it to click through the purchase journey.' },
+        { link: { t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/1c1PSxnXm3tlVd4zGZrgdr/KPT?node-id=118-4501&p=f&viewport=-265%2C161%2C0.06&t=fsvQg7MRy4EluJxQ-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=118%3A4501&page-id=14%3A14' } }
+      ] }
+    ]
+  },
+  {
+    id: 'rsa-app', coverImg: { card: 'case/rsa/cover-card-v3.webp', wide: 'case/rsa/cover-wide.webp', alt: 'RSA rider app and mechanic app screens shown on two phones' }, title: 'RSA: A Mechanic When You’re Stranded', cat: 'Mobile apps · UX Research & UI',
+    desc: 'Two apps that connect stranded two-wheeler riders with trusted nearby mechanics, from interviews and research to a tested hi-fi prototype.',
+    lead: 'Designing a rider app and a mechanic app that help stranded two-wheeler riders in India find trusted help fast, from research to a tested prototype.',
+    meta: [['Role', 'UX research, IA, flows, UI design'], ['Platform', 'Two mobile apps: Rider and Mechanic'], ['Focus', 'Two-wheeler breakdowns in India'], ['Tools', 'Figma']],
+    links: [{ t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/Lu1XZOHZ8MXXuj5ZXeN0oF/RSA-Mechanic-Service?node-id=93-1035&p=f&viewport=-3%2C144%2C0.27&t=JHpPM1BQ9Snai3Eh-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=93%3A1035&show-proto-sidebar=1&page-id=0%3A1' }],
+    sections: [
+      { t: 'Overview', b: [
+        { p: 'RSA is a pair of mobile apps for roadside assistance on two-wheelers in India. The rider app helps a stranded rider find and book a trusted mechanic nearby. The mechanic app lets local mechanics receive jobs, quote fairly and bill digitally.' },
+        { p: 'I took it through the full process: secondary research, user segments and stakeholders, competitor analysis, five interviews, personas, affinity mapping, a refined problem statement, a user journey map, information architecture, user flows, a hi-fi prototype and usability testing.' },
+        { nums: [
+          { n: '5', l: 'interviews' },
+          { n: '5', l: 'user segments' },
+          { n: '12', l: 'affinity themes' },
+          { n: '3', l: 'user personas' }
+        ] }
+      ] },
+      { t: 'Problem', b: [
+        { big: 'India has over 243 million two-wheelers, yet roadside help is 80–90% unorganised.' },
+        { p: 'Despite high smartphone usage, more than 70% of local mechanics lack digital visibility. A stranded rider relies on nearby, unverified garages, searches on foot or pushes the vehicle to get help. That means delayed support, trust and safety concerns and inconsistent pricing. It hits daily commuters, vulnerable riders and time-sensitive gig workers hardest, and support for EVs and newer vehicles is limited.' },
+        { cards: [
+          { t: 'What riders are forced to do', d: 'Rely on nearby, unverified garages, physically search for help, or push the vehicle to the nearest repair point.' },
+          { t: 'What they lack', d: 'Immediate assistance, reliable service options and a trusted system to base decisions on.' },
+          { t: 'What it causes', d: 'Delays, uncertain service quality, price negotiation and perceived overcharging, and safety concerns in isolated or poorly lit areas.' }
+        ] },
+        { big: 'The gap is a unified, real-time and trustworthy connection between riders and mechanics.' },
+        F('problem', 2800, 1365, 2400, 'Refined problem statement and its key pillars: the ecosystem suffers from fragmentation, lack of real-time accessibility and absence of trust, standardisation and transparency', 'Refined problem statement and the key pillars behind it.')
+      ] },
+      { t: 'Market', b: [
+        { p: 'I started with secondary research on two-wheelers, the repair ecosystem and breakdown risk in India. Six themes came out of it.' },
+        { sm: true, nums: [
+          { n: '243M', l: 'registered two-wheelers in India' },
+          { n: '80–90%', l: 'of two-wheeler repair is in local garages' },
+          { n: '70%+', l: 'of local mechanics lack digital visibility' },
+          { n: '44.8%', l: 'of road deaths are two-wheeler riders' }
+        ] },
+        { cards: [
+          { t: '1. Two-wheelers dominate', d: 'Over 243 million registered, about 74% of all vehicles, with annual sales above 20 million: the largest market in the world. Over 60% of households own one, especially in middle-income and semi-urban areas where public transport is inconsistent. <strong>So what:</strong> a breakdown disrupts livelihood, commuting and essential mobility.' },
+          { t: '2. A fragmented repair ecosystem', d: '80–90% of two-wheeler servicing happens in independent roadside garages: single-owner, no standard pricing, no service records, no digital booking. About 60–65% of owners prefer local mechanics for price and speed, and about 80% of bikes move to local garages once the 3–5 year OEM warranty ends, when older vehicles fail more. <strong>So what:</strong> riders trust local mechanics but cannot find them in an emergency.' },
+          { t: '3. A digital visibility gap', d: 'Only about 59,000 repair shops are in online directories. Over 80% of small garages have no digital presence, and over 70% of mechanics in semi-urban and rural India are not on maps or search. Many run on informal local reputation. <strong>So what:</strong> the problem is not a lack of mechanics but a lack of discoverability.' },
+          { t: '4. Gig work runs on two wheels', d: 'NITI Aayog estimated 7.7 million gig workers in 2020–21 and expects 23.5 million by 2029–30. Food, grocery and courier platforms rely on two-wheelers for last-mile delivery, and the bike is the worker’s income. A breakdown means missed deliveries, cancellation penalties, lost incentives and, without a quick fix, a full day’s earnings. <strong>So what:</strong> gig workers feel higher urgency than regular riders.' },
+          { t: '5. Breakdowns are safety risks', d: 'India has some of the highest road accident rates in the world, and two-wheeler riders account for about 45% of road deaths (44.8% in 2023). Being stranded means highway exposure, poor lighting at night, traffic hazards, a higher risk of a secondary accident and vulnerability to harassment or exploitation, hitting women, senior riders and long-distance travellers hardest. <strong>So what:</strong> a breakdown is also a safety situation.' },
+          { t: '6. EVs are rising, repair is not', d: 'Electric two-wheelers were about 6.5% of new sales in FY26 and are projected to reach around 30% by 2030. Few mechanics are trained in battery diagnostics, and riders depend on brand service centres. <strong>So what:</strong> EV riders face a repair gap, especially outside metro cities.' }
+        ] },
+        { h: 'Breakdown and roadside assistance numbers' },
+        { ul: [
+          'Local garages handle roughly 80–90% of two-wheeler servicing, and that unorganised market is nearly impossible to search when a rider is stranded in an unfamiliar area or off-hours.',
+          'Roadside assistance is built around cars: passenger cars made up about 73% of global roadside-assistance revenue in 2025, and the rest is mostly commercial vehicles.',
+          'Globally, towing is the largest roadside-assistance service (about 30% of revenue) and tyre replacement is the fastest-growing (about 7.6% a year), because most breakdowns need professional help.',
+          'With no centralised distress signal for two-wheelers, a rider in a non-metro area may spend 30–60 minutes locating or walking to a shop.',
+          'Without a standard platform, riders face emergency pricing: 50–100% overcharging when they are most vulnerable.'
+        ] },
+        { h: 'Sources' },
+        { ul: [
+          "<a href=\"https://www.dailyexcelsior.com/over-3-3-lakh-deaths-in-2-wheeler-accidents-from-2019-23-govt-working-to-make-roads-safer-gadkari/\" target=\"_blank\" rel=\"noopener\">Press Trust of India via Daily Excelsior</a>: MoRTH data shows two-wheeler riders were 45% (77,539) of road deaths in 2023.",
+          "<a href=\"https://www.newslaundry.com/2025/11/10/more-two-wheelers-gig-workers-under-pressure-in-india-9-bike-riders-die-every-hour\" target=\"_blank\" rel=\"noopener\">IndiaSpend via Newslaundry</a>: two-wheelers were 74% of registered vehicles in 2022.",
+          "<a href=\"https://www.autocarpro.in/analysis/a-come-back-year-for-two-wheelers-132087\" target=\"_blank\" rel=\"noopener\">Autocar Professional</a>: record 21.4 million two-wheelers sold in FY26; electric two-wheelers about 6.5% of sales.",
+          "<a href=\"https://www.dataforindia.com/vehicle-ownership-in-india/\" target=\"_blank\" rel=\"noopener\">Data for India, HCES 2023–24</a>: over 60% of households own a motorcycle or scooter.",
+          "<a href=\"https://www.niti.gov.in/sites/default/files/2022-06/Policy_Brief_India%27s_Booming_Gig_and_Platform_Economy_27062022.pdf\" target=\"_blank\" rel=\"noopener\">NITI Aayog, India’s Booming Gig and Platform Economy</a>: 7.7 million gig workers in 2020–21, 23.5 million by 2029–30.",
+          "<a href=\"https://www.autocarpro.in/news/electric-vehicles-set-to-capture-30-of-indias-two-wheeler-market-by-2030-128604\" target=\"_blank\" rel=\"noopener\">Kearney via Autocar Professional</a>: electric vehicles projected at 30% of two-wheeler sales by 2030.",
+          "<a href=\"https://inc42.com/?p=179977\" target=\"_blank\" rel=\"noopener\">Inc42</a>: local garages hold about 80% of the two-wheeler aftersales market, the low end of the 80–90% range.",
+          "<a href=\"https://www.mordorintelligence.com/industry-reports/vehicle-roadside-assistance-market\" target=\"_blank\" rel=\"noopener\">Mordor Intelligence</a>: global roadside-assistance market by vehicle and service type, 2025."
+        ] }
+      ] },
+      { t: 'Segments', b: [
+        { p: 'I split riders into five segments by vehicle, scale, urgency and key need. The Life-Link segment, gig workers for whom the bike is a mobile office, is the most critical.' },
+        { cards: [
+          { t: 'Life-Link: gig and platform workers', d: 'Delivery partners and bike-taxi riders on 100–110cc bikes and EVs. A breakdown during a “10-minute delivery” means cancellations, penalties and zero earnings. Urgency: extreme. They need an on-site fix within 15–20 minutes.' },
+          { t: 'Reliability: daily commuters', d: 'Office-goers, students and small business owners, about 60–65% of riders. Vehicles are often 3–5 years old and fail at peak hours. Urgency: high. They need reliable discovery during office hours.' },
+          { t: 'Vulnerable: women riders and seniors', d: 'Gearless-scooter riders, about 18–22% of riders. They fear being stranded in isolated areas or late at night. Urgency: high (safety). They need verified, trusted mechanics.' },
+          { t: 'Tech-adaptation: EV riders', d: 'Riders of electric scooters, 2–3% today but growing 40–50% a year. Local mechanics cannot fix a motor controller or battery sensor. Urgency: medium. They need specialised support.' },
+          { t: 'Explorer: long-distance travellers', d: 'Weekend tourers and inter-city riders on 125–250cc+ bikes, 5–7% of riders. Breakdowns on rural highways can be 10–20 km from the nearest shop. Urgency: high. They need help in remote locations.' }
+        ] },
+        F('segments', 2800, 1684, 2480, 'User segment table with five segments: Life-Link, Reliability, Vulnerable, Tech-Adaptation and Explorer, compared on vehicle, demographics, impact, scale, pain point, urgency and key need', 'User segments compared on vehicle, demographics, impact, scale, pain point, urgency and key need.'),
+        { h: 'Stakeholders' },
+        { p: 'A power and interest matrix sorted everyone around the product by how closely to work with them.' },
+        { kv: [
+          ['Manage closely', 'Riders and vehicle owners, local mechanics, platform and product team'],
+          ['Keep satisfied', 'Government and transport authorities, OEMs (vehicle manufacturers)'],
+          ['Keep informed', 'EV riders, long-distance riders'],
+          ['Monitor', 'Spare parts suppliers, general public']
+        ] },
+        F('power', 1800, 1619, 0, 'Power and interest matrix placing stakeholders into keep satisfied, manage closely, monitor and keep informed', 'Power and interest matrix.'),
+        { h: 'How the system fits together' },
+        { kv: [
+          ['Core loop', 'Riders, platform, mechanics, riders. A rider requests help, the platform matches a mechanic, the mechanic delivers the service, and the rider pays and gives feedback.'],
+          ['Control layer', 'Government sets rules, safety and compliance for the platform. OEMs share technical knowledge and EV systems with the platform and mechanics.'],
+          ['Support layer', 'Spare parts suppliers supply mechanics. The general public influences riders indirectly through awareness and word of mouth.']
+        ] },
+        F('system', 2800, 1106, 2400, 'System diagram showing riders, the platform and local mechanics in a core loop, with government and manufacturers as a control layer and spare part suppliers and the general public as a support layer', 'System diagram: the actors and how value and control flow between them.')
+      ] },
+      { t: 'Competitors', b: [
+        { p: 'I compared five alternatives on category, business model, key features, strengths, weaknesses and the gap each leaves open: MotoAid, Ride N Repair, MotoSure, OEM roadside programmes (Hero, Honda, Bajaj, TVS) and the informal mechanic network.' },
+        F('competitors', 2800, 2119, 2200, 'Competitor analysis table covering MotoAid, Ride N Repair, Motosure, OEM roadside assistance programmes and the informal mechanic network', 'Competitor analysis, including the opportunity gap for each.'),
+        { big: 'They digitise service and dispatch. None solves discovery of local mechanics.' },
+        { kv: [
+          ['MotoAid', 'Digitises service with certified mechanics, live tracking and transparent pricing, but works mostly in cities with a curated network, not the informal mechanic ecosystem.'],
+          ['Ride N Repair', 'A service-centric aggregator with AI dispatch across many cities. It covers cars too, and semi-urban and rural markets stay underserved.'],
+          ['MotoSure', 'Emergency-focused, with GPS dispatch, live tracking and cashless payment. It serves many vehicle types, relies on partner vendors and offers no way to explore independent mechanics.'],
+          ['OEM programmes', 'High trust and trained technicians, but locked to one brand, slow when service centres are far, and weak on rural and highway areas.'],
+          ['Informal network', 'Everywhere, cheap, fast and trusted locally, but with no digital discoverability, no standard pricing and safety concerns for women riders. Roughly 80–90% of the market, and completely offline.']
+        ] }
+      ] },
+      { t: 'Interviews', b: [
+        { p: 'I interviewed five people in Pune: four riders across the segments and a local mechanic. Below are the insights from each.' },
+        { h: 'Interview 1: Reliability segment, 56-year-old man' },
+        { ul: [
+          'Preventive signals, such as warning lights and unusual noises, help avoid emergencies.',
+          'His car once broke down in extreme traffic, and he could not even park at the roadside.',
+          'He is unaware of any emergency service. Without a mechanic shop nearby, he has no way to find help, though he might use Google Maps to locate one.',
+          'After losing a lot of money at a small local shop, he relies only on professional service centres. He finds roadside assistance risky for branded cars, and service centres offer no emergency help.',
+          'He expects instant, skilled help from pickup to complete repair, or towing.',
+          'He wants verified mechanics (reviews and ratings), and coverage in remote areas and on highways for long journeys.'
+        ] },
+        { h: 'Interview 2: Vulnerable segment, 52-year-old woman' },
+        { ul: [
+          'She panics when her scooter breaks down, because she knows of no instant service that could help.',
+          'She feels unsafe at local repair garages because of the male-dominated environment.',
+          'She doubts the quality of local work and fears being overcharged. She has trust issues.',
+          'She expects reviews and ratings on the app, especially from women, and instant service.',
+          'She wants details of the mechanic’s eligibility, so she can tell whether he can solve her vehicle’s issue.'
+        ] },
+        { h: 'Interview 3: Vulnerable and tech-adaptation segments, 21-year-old woman' },
+        { ul: [
+          'She rides an electric scooter to college every day for 3 years, because it is light and suits her height. Her experience has been excellent, and she has had no unexpected breakdown yet.',
+          'She trusts only her EV’s service centre. Only for punctures and brake repairs does she go to local shops.',
+          'In heavy monsoon rain she hesitates to ride, afraid that water might reach the battery.',
+          'There are no charging points at her college, so she charges daily. If the battery runs low, she could be stranded with no help around.',
+          'Her EV brand offers no roadside assistance. She would have to call its helpline from wherever she is stranded.'
+        ] },
+        { h: 'Interview 4: Local mechanic, 45' },
+        { kv: [
+          ['Background', 'Mechanic for 16 years, with his own shop for over 5. Repairs two- and four-wheelers, except EVs. Worked 12 years in his cousin’s garage after a B.Com, with no formal training.'],
+          ['Getting customers', 'Customers find him on WhatsApp, Instagram, Facebook, Twitter, Google and JustDial, and his garage is listed on Google and JustDial. He started RSA services to grow. He prefers phone calls to messages, as they give a clearer picture of the issue.'],
+          ['Roadside work', 'About 7 to 8 RSA calls a month, within a 5 km radius, with a ₹150 travel charge. He asks for the symptoms first (not starting, brake issue, blown fuse), carries the tools he needs, and tows the vehicle to his shop if it cannot be fixed on the spot. He attends about 5 customers a day, and at peak times sends extra requests to nearby shops.'],
+          ['Pricing', 'He records jobs in a bill book and charges MRP only. Customers often negotiate, undervalue his effort and skill, and prefer the repair done in front of them. Price negotiation is his main challenge.'],
+          ['Competition and trust', 'He was once the only mechanic in his area and now has 4 more nearby. Loyal regulars stay, while first-time customers move between providers. Personal contact and clear communication build trust and loyalty.'],
+          ['Skills and EVs', 'He splits repairs into general service (punctures, brakes, battery) and major service. Engines of 150cc and above, and BS6 vehicles, are harder to repair, because they have ECUs, extra sensors, emission controls, fuel injection and catalytic converters that need diagnostic tools and training. He does not repair EVs, only basic things like punctures and brakes. He knows he will need to learn BS6, and is open to learning EV repair.'],
+          ['On a platform', 'He would join a dedicated roadside platform if it brings more customers and improves accessibility, but wants full control over pricing. He does not support fixed pricing, because labour and service quality vary between providers.']
+        ] },
+        { h: 'Interview 5: Life-Link segment, 35-year-old man' },
+        { ul: [
+          'He has been a Swiggy food delivery agent for about 2 years.',
+          'In any disruption, he must inform both the customer and the company. Failing to do so brings complaints and penalties, and repeated lapses can lead to termination.',
+          'If the customer agrees to a delay, he repairs the vehicle. If not, he must arrange another way to deliver on time, or a colleague takes over the order.',
+          'Penalties are deducted directly from his salary.',
+          'In a breakdown, he looks for nearby garages and pushes his vehicle there. He knows of no app or service that could help.'
+        ] }
+      ] },
+      { t: 'Personas', b: [
+        { p: 'Three personas came out of the interviews: the mechanic who supplies help, the commuter who needs it, and the delivery agent who cannot afford to wait for it.' },
+        { big: 'The mechanic is skilled and willing. The rider is stranded. Nothing connects them.' },
+        { personas: [
+          {
+            "tone": "",
+            "role": "Mechanic",
+            "name": "Ramesh",
+            "meta": [
+              [
+                "Age",
+                "45 years"
+              ],
+              [
+                "Location",
+                "Pune (semi-urban, locality-based garage)"
+              ],
+              [
+                "Experience",
+                "16 years (started working early, now runs his own shop)"
+              ],
+              [
+                "Education",
+                "B.Com (not formally trained as a mechanic)"
+              ]
+            ],
+            "quote": "Customers always bargain… but they don’t understand the effort behind the work. If I get a system that brings customers fairly, I’m open to it - but pricing should be mine.",
+            "groups": [
+              {
+                "t": "Work context",
+                "i": [
+                  "Runs an independent garage",
+                  "Handles ~5 customers a day (walk-ins and calls)",
+                  [
+                    "Customers come via",
+                    [
+                      "Google listing",
+                      "Justdial",
+                      "Local word-of-mouth"
+                    ]
+                  ],
+                  [
+                    "Categorises work into",
+                    [
+                      "General service: puncture, brakes, battery",
+                      "Major service: full vehicle servicing"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Behaviour and workflow",
+                "i": [
+                  "Prefers phone calls over messages for RSA, for a faster understanding of issues",
+                  [
+                    "During breakdown requests",
+                    [
+                      "Asks the customer about symptoms",
+                      "Carries tools accordingly",
+                      "If not fixable, tows the vehicle to his shop"
+                    ]
+                  ],
+                  [
+                    "In case of high workload",
+                    [
+                      "Redirects customers to nearby garages"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Pricing behaviour",
+                "i": [
+                  "Sets his own pricing (does not support fixed rates)",
+                  "Keeps pricing reasonable, within MRP",
+                  [
+                    "Faces",
+                    [
+                      "Frequent negotiation",
+                      "Customers undervaluing his effort"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Customer relationship",
+                "i": [
+                  "Has a strong base of loyal customers",
+                  [
+                    "Builds trust through",
+                    [
+                      "Clear communication",
+                      "Transparency in work",
+                      "Personal interaction"
+                    ]
+                  ],
+                  [
+                    "Customers often",
+                    [
+                      "Want repairs done in front of them",
+                      "Have trust concerns initially"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Challenges",
+                "num": true,
+                "i": [
+                  [
+                    "Pricing pressure",
+                    [
+                      "Constant bargaining",
+                      "Lack of appreciation for his effort"
+                    ]
+                  ],
+                  [
+                    "Competition",
+                    [
+                      "Earlier: the only mechanic in the area",
+                      "Now: 4+ nearby competitors",
+                      "Loyal customers are stable, new customers fluctuate"
+                    ]
+                  ],
+                  [
+                    "Skill limitations",
+                    [
+                      "Does not repair EVs",
+                      "Finds 150cc+ vehicles complex",
+                      "Finds BS6 vehicles difficult due to advanced systems"
+                    ]
+                  ],
+                  [
+                    "Lack of a digital ecosystem",
+                    [
+                      "Only a basic listing (Google, Justdial)",
+                      "No structured system for emergency requests or customer management"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Needs",
+                "i": [
+                  "More consistent customer flow",
+                  "Better visibility during emergencies",
+                  [
+                    "A fair system that",
+                    [
+                      "Does not fix pricing",
+                      "Respects skill differences"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Goals and motivations",
+                "i": [
+                  "Maintain steady income",
+                  "Retain loyal customers",
+                  "Grow his customer base",
+                  "Improve service quality"
+                ]
+              },
+              {
+                "t": "Future mindset",
+                "i": [
+                  "Open to learning BS6 vehicle systems and EV repair",
+                  "Open to using an RSA platform, only if it benefits him and keeps pricing control"
+                ]
+              }
+            ],
+            "insight": "The mechanic is skilled and willing, but limited by visibility, trust barriers, and lack of structured demand during emergencies."
+          },
+          {
+            "tone": "amber",
+            "role": "Daily commuter",
+            "name": "Rahul",
+            "meta": [
+              [
+                "Age",
+                "22–35 years"
+              ],
+              [
+                "Location",
+                "Pune (urban and semi-urban areas)"
+              ],
+              [
+                "Vehicle type",
+                "Two-wheeler (scooter / bike)"
+              ],
+              [
+                "Usage",
+                "Daily commute and work-related travel"
+              ]
+            ],
+            "quote": "If my vehicle stops, I just try to find someone nearby… there’s no proper way to get help.",
+            "groups": [
+              {
+                "t": "Context of use",
+                "i": [
+                  "Relies heavily on a two-wheeler for daily mobility",
+                  [
+                    "Travels through",
+                    [
+                      "Local roads",
+                      "Semi-urban areas"
+                    ]
+                  ],
+                  "Uses local mechanic shops for repairs",
+                  "Service centres are available, but do not provide emergency roadside support"
+                ]
+              },
+              {
+                "t": "Breakdown behaviour",
+                "i": [
+                  [
+                    "In case of breakdown",
+                    [
+                      "Searches for nearby local mechanic shops",
+                      "If none is found, physically looks around",
+                      "May push the vehicle manually to reach a garage"
+                    ]
+                  ],
+                  "Has no access to, or awareness of, any RSA app or service"
+                ]
+              },
+              {
+                "t": "Key pain points",
+                "num": true,
+                "i": [
+                  [
+                    "No emergency support",
+                    [
+                      "No structured way to get help during breakdowns",
+                      "Completely dependent on luck and nearby availability"
+                    ]
+                  ],
+                  [
+                    "Discovery gap",
+                    [
+                      "Difficult to find mechanics instantly",
+                      "Cannot tell who is nearby and available"
+                    ]
+                  ],
+                  [
+                    "Physical effort",
+                    [
+                      "Has to push the vehicle manually",
+                      "Has to search physically in unknown areas"
+                    ]
+                  ],
+                  [
+                    "Lack of a reliable system",
+                    [
+                      "No centralised platform",
+                      "No trusted service network"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Behavioural traits",
+                "i": [
+                  "Reactive (acts after the breakdown happens)",
+                  "Relies on immediate, visible solutions",
+                  [
+                    "Values",
+                    [
+                      "Speed",
+                      "Proximity",
+                      "Convenience"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Needs",
+                "i": [
+                  "Instant access to nearby mechanics",
+                  "Emergency assistance during breakdowns",
+                  "Reliable and quick service",
+                  "Reduced physical effort"
+                ]
+              },
+              {
+                "t": "Opportunity area",
+                "i": [
+                  "Real-time mechanic discovery",
+                  "Emergency roadside assistance",
+                  "Location-based service matching"
+                ]
+              }
+            ],
+            "insight": "The rider’s problem is not repair. It is the lack of immediate, accessible help at the moment of breakdown."
+          },
+          {
+            "tone": "coral",
+            "role": "Delivery agent",
+            "name": "Amit",
+            "meta": [
+              [
+                "Age",
+                "35 years"
+              ],
+              [
+                "Location",
+                "Pune"
+              ],
+              [
+                "Occupation",
+                "Food delivery agent (Swiggy)"
+              ],
+              [
+                "Experience",
+                "~2 years"
+              ],
+              [
+                "Vehicle type",
+                "Two-wheeler (scooter / bike)"
+              ]
+            ],
+            "quote": "If my vehicle stops, I have to manage everything myself - inform, fix, or find another way… or I lose money.",
+            "groups": [
+              {
+                "t": "Context of use",
+                "i": [
+                  "Uses a two-wheeler as his primary work tool",
+                  [
+                    "Daily income depends on",
+                    [
+                      "Timely deliveries",
+                      "Order completion"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Work behaviour",
+                "i": [
+                  [
+                    "During delivery issues (e.g. a breakdown)",
+                    [
+                      "First informs the customer",
+                      "Waits for the customer’s response: if okay with the delay, repairs the vehicle; if not, arranges alternative transport"
+                    ]
+                  ],
+                  [
+                    "Alternative actions",
+                    [
+                      "Contacts colleagues to take over the delivery",
+                      "Ensures the order is completed on time"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Communication dependency",
+                "i": [
+                  [
+                    "Must inform",
+                    [
+                      "Customer",
+                      "Company"
+                    ]
+                  ],
+                  [
+                    "Because",
+                    [
+                      "Failure to inform leads to complaints",
+                      "It leads to penalties or fines",
+                      "Repeated negligence risks termination"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Breakdown behaviour",
+                "i": [
+                  [
+                    "In case of an unexpected breakdown",
+                    [
+                      "Searches for nearby garages",
+                      "Pushes the vehicle manually to reach one"
+                    ]
+                  ],
+                  [
+                    "Not aware of any",
+                    [
+                      "RSA app",
+                      "Emergency assistance service"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Key pain points",
+                "num": true,
+                "i": [
+                  [
+                    "No immediate assistance",
+                    [
+                      "No system for instant help during breakdowns"
+                    ]
+                  ],
+                  [
+                    "High risk of penalties",
+                    [
+                      "Delays directly impact income",
+                      "Strict dependency on communication"
+                    ]
+                  ],
+                  [
+                    "Physical effort",
+                    [
+                      "Has to move the vehicle manually in breakdown situations"
+                    ]
+                  ],
+                  [
+                    "Time sensitivity",
+                    [
+                      "Every delay affects earnings, ratings and job security"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Financial pressure",
+                "i": [
+                  [
+                    "If penalties occur",
+                    [
+                      "The amount is directly deducted from his salary"
+                    ]
+                  ],
+                  [
+                    "Creates",
+                    [
+                      "Stress",
+                      "Urgency to avoid delays"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": "Needs",
+                "i": [
+                  "Instant roadside assistance",
+                  "Quick and reliable repair support",
+                  "Faster alternatives during emergencies",
+                  "Reduced dependency on manual effort"
+                ]
+              },
+              {
+                "t": "Opportunity",
+                "i": [
+                  "Real-time emergency assistance",
+                  "Fast mechanic discovery",
+                  "Backup delivery coordination support"
+                ]
+              }
+            ],
+            "insight": "For delivery agents, a vehicle breakdown is not just a delay. It is a direct financial and job risk."
+          }
+        ] }
+      ] },
+      { t: 'Affinity mapping', b: [
+        { p: 'I clustered the interview notes into twelve themes. Each cluster ends in a core pattern, the single sentence that sums it up.' },
+        { cards: [
+          { t: '1. Emergency breakdown struggles', d: 'A breakdown is a chaotic, unstructured and stressful experience.' },
+          { t: '2. Discovery gap', d: 'Help exists, but it is not discoverable when it is needed most.' },
+          { t: '3. Trust and safety concerns', d: 'Trust is not built into the system. It is earned manually.' },
+          { t: '4. Pricing and transparency', d: 'Pricing is uncertain, subjective and conflict-heavy.' },
+          { t: '5. Time sensitivity and urgency', d: 'Time loss means financial and emotional stress.' },
+          { t: '6. Communication gaps', d: 'Communication is critical but unstructured.' },
+          { t: '7. Skill and service limitations', d: 'Problem complexity and mechanic capability do not match.' },
+          { t: '8. EV-specific challenges', d: 'The EV ecosystem is underdeveloped and fragmented.' },
+          { t: '9. Customer and mechanic relationship', d: 'Relationships are personal, not system-driven.' },
+          { t: '10. Competition and market reality', d: 'The market is highly fragmented and competitive.' },
+          { t: '11. Openness to digital solutions', d: 'Adoption is possible, if it is fair and useful.' },
+          { t: '12. Behavioural patterns', d: 'Today’s system is informal, reactive and manual.' }
+        ] },
+        { big: 'The ecosystem is not broken for lack of service. It is broken for lack of structure, trust and real-time accessibility.' },
+        F('affinity', 3000, 1782, 3000, 'Affinity map with twelve themes, from emergency breakdown struggles to behavioural patterns, each with its sticky notes and a core pattern', 'Affinity map: twelve themes and their core patterns.')
+      ] },
+      { t: 'Scenario', b: [
+        { p: 'I defined the core scenario to design around: a commuter who breaks down on the way to work.' },
+        { kv: [
+          ['Actor', 'A dependent commuter'],
+          ['Motivator', 'Needs to reach the destination on time for work, and seeks immediate help during the breakdown.'],
+          ['Intention', 'Find a nearby, reliable mechanic quickly and get the vehicle repaired instantly.'],
+          ['Action', 'Tries to understand the issue, looks for nearby garages and help around the area. May use Google Maps if aware, or physically search for help or push the vehicle.'],
+          ['Resolution', 'Reaches a local mechanic and gets it repaired, or finds an alternative way to complete the task.']
+        ] },
+        F('scenario', 1700, 1637, 0, 'Scenario definition table with actor, motivator, intention, action and resolution', 'Scenario definition.')
+      ] },
+      { t: 'User journey', b: [
+        { p: 'I mapped the scenario into a seven-stage journey, from a normal commute to the moment the vehicle is fixed. For each stage I recorded what the rider does, what hurts, how they feel and what they say. The delivery-agent layer adds time pressure on top of the same path.' },
+        { big: 'Emotion falls at the breakdown and keeps sinking through the search. Relief only arrives at the very end.' },
+        { cards: [
+          { t: 'Stages 1 to 2: before and at the breakdown', d: 'Everything feels normal and comfortable until the vehicle suddenly stops. Riders have no awareness of RSA services and no emergency plan, so the first reaction is panic and confusion. Vulnerable riders add fear.' },
+          { t: 'Stages 3 to 4: searching and reaching help', d: 'The lowest stretch. There is no reliable discovery and no trust in unknown mechanics, so riders look around, use Google Maps if they know to, or push the vehicle. Frustration turns to exhaustion and vulnerability, especially at night or in isolated areas.' },
+          { t: 'Stages 5 to 7: the mechanic, the clock and the fix', d: 'Riders doubt the mechanic, fear overcharging and stay to watch the repair. Delivery agents also risk penalties and salary deductions. The resolution brings relief, but only after delay, effort and stress have piled up.' }
+        ] },
+        { big: 'Three moments to design for: discovery, trust and price.' },
+        F('journey', 3000, 2047, 3000, 'User journey map across seven stages from before the breakdown to resolution, with rows for situation, actions, pain signals, emotions with an emotion curve, and quotes', 'User journey map: seven stages, from a normal commute to resolution.')
+      ] },
+      { t: 'From insight to feature', b: [
+        { big: 'Each decision traces back to something riders or mechanics told me.' },
+        { cards: [
+          { t: 'SOS/Home', d: 'The discovery gap led to a home screen built for emergencies: current location, a search bar, a one-tap “Order a mechanic” button and common services (general, oil service) in a horizontal scroll.' },
+          { t: 'Verified mechanics', d: 'Trust and safety concerns, especially from women riders, led to KYC or skill-test onboarding for mechanics and reviews and ratings that riders see before they book.' },
+          { t: 'Price you can trust', d: 'Mechanics want pricing control, riders fear overcharging. Mechanics set a price range only within a standard bracket. Extra work needs the rider’s approval of a revised quote, and a digital bill closes the job.' },
+          { t: 'Live tracking and loud requests', d: 'Time sensitivity and communication gaps led to live tracking of the mechanic for riders, and a loud, distinct request notification and a contact step for mechanics.' },
+          { t: 'My Garage', d: 'One interviewee said preventive signals help avoid emergencies, so the rider app keeps vehicle health alerts, service history and documents in one place.' },
+          { t: 'Tools for mechanics', d: 'A mechanic who is skilled but invisible needs jobs, an online/offline toggle, an earnings graph, a parts marketplace and an academy, since he is open to learning BS6 and EV repair.' }
+        ] }
+      ] },
+      { t: 'Information architecture', b: [
+        { p: 'Two apps share one system. The rider app is built around a single emergency action, and the mechanic app around jobs, earnings and credibility.' },
+        { cards: [
+          { t: 'Rider app', d: 'Three tabs. My Garage holds vehicle health alerts, service history and vehicle documents. SOS/Home holds current location, search, the “Order a mechanic” CTA and common services. Account holds profile, address and history, documents, and help and support.' },
+          { t: 'Mechanic app', d: 'Three areas. Jobs has an online/offline toggle at the top right, request notifications and a parts marketplace. Earnings shows a graph and a detailed, downloadable history. Profile covers verification, setting a price range within the standard bracket, and an academy.' }
+        ] },
+        F('ia', 2800, 1435, 2576, 'Information architecture for the Rider app and the Mechanic app', 'Information architecture: Rider app and Mechanic app.')
+      ] },
+      { t: 'User flows', b: [
+        { p: 'The two flows meet at the booking. The rider’s journey is short and reassuring. The mechanic’s has more branches, because that is where price and trust are decided.' },
+        F('flows', 2000, 2428, 1736, 'User flows for the rider, from SOS/Home to payment, and for the mechanic, from receiving a request to closing the job, including the revised quote with two rejection exits', 'Rider’s flow and mechanic’s flow.'),
+        { ul: [
+          'Rider: SOS/Home, order a mechanic, choose one by reviews and ratings, book, track the mechanic, approve or decline a revised quote after diagnosis, then pay in the app.',
+          'Mechanic: go online, receive a request with a loud notification, read the breakdown description and carry the right parts, contact the customer, accept, then navigate with Google Maps.',
+          'At arrival the mechanic diagnoses the issue. Any extra labour or parts go into a revised quote, and no work starts until the price is agreed.',
+          'If the rider approves, the mechanic completes the job and fills a digital bill with checkboxes for parts used (tube, oil, cable). The loop closes with a photo of the fixed part and an OTP from the rider.',
+          'If the rider rejects, the mechanic either does only the originally agreed work, if it is safe and functional, or the job is cancelled and a visit fee is charged.'
+        ] }
+      ] },
+      { t: 'Testing', b: [
+        { p: 'I tested the prototype with mechanics and riders and collected their feedback on the key moments.' },
+        { themes: [
+          { t: 'Mechanics: what worked', i: ['The loud, distinct request notification is “a life-saver” in a noisy garage', 'The digital bill is faster than writing on paper, and looks professional to customers', 'The OTP completion loop feels secure'] },
+          { t: 'Mechanics: to improve', i: ['Checked parts should deduct automatically from Parts Marketplace inventory, so he knows when stock runs low', 'The OTP loop needs a backup when the rider’s phone has died or cannot receive the text'] },
+          { t: 'Riders: what worked', i: ['Live tracking lowers anxiety: knowing how far the mechanic is makes a huge difference', 'Seeing KYC and skill tests on the profile feels much safer than booking a stranger', 'The large SOS/Home button is clear and easy to find even when flustered', 'A standard price bracket removes the fear of being overcharged'] },
+          { t: 'Riders: to improve', i: ['The Revised Quote step is nerve-wracking: declining after the mechanic has arrived, and paying the Visit Fee while still stranded, feels awkward', 'A more prominent Call button during tracking, to say they have moved to a safer, better-lit spot'] }
+        ] },
+        { big: 'Testing backed the core flow, and pointed at two fragile moments: the revised quote and closing the job with an OTP.' },
+        F('testing', 2800, 1327, 2576, 'Testing feedback from mechanics and riders on sticky notes', 'Testing feedback from mechanics and riders.')
+      ] },
+      { t: 'Prototype', b: [
+        { p: 'The hi-fi prototype covers both apps. Open it to click through the rider’s booking and the mechanic’s job.' },
+        { link: { t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/Lu1XZOHZ8MXXuj5ZXeN0oF/RSA-Mechanic-Service?node-id=93-1035&p=f&viewport=-3%2C144%2C0.27&t=JHpPM1BQ9Snai3Eh-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=93%3A1035&show-proto-sidebar=1&page-id=0%3A1' } }
+      ] }
+    ]
+  },
+  {
+    id: 'school-safety', coverImg: { card: 'case/school/cover-card.webp', wide: 'case/school/cover-wide.webp', alt: 'SafetyHub admin portal reports and analytics screen shown on a laptop' }, title: 'School Safety: Know Where Every Child Is', cat: 'Systems design · Admin dashboard',
+    desc: 'A real-time campus system using BLE tags for automated attendance, access control and emergency workflows.',
+    lead: 'Designing a real-time campus monitoring ecosystem using BLE tracking, automated attendance, and emergency workflows.',
+    meta: [['Role', 'UX research, UI design'], ['Context', 'Team project'], ['Focus', 'Competitor analysis, stakeholder mapping, personas'], ['Tools', 'Figma']],
+    links: [{ t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/c6Kb04w3H8Uh6TbOr4lvBZ/Admin-Portal?node-id=111-3962&viewport=29%2C-273%2C0.28&t=6aTToZ8q5TgKWUEE-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A2&show-proto-sidebar=1&page-id=0%3A1' }],
+    sections: [
+      { t: 'Overview', b: [
+        { p: 'Schools rely on fragmented systems for attendance, access control and emergency communication. Roll calls are manual, restricted areas depend on staff keeping watch, and emergencies depend on verbal coordination.' },
+        { p: 'Our team set out to design a scalable, real-time system that automates these operations and improves safety for students, staff and administrators.' },
+        { cards: [
+          { t: 'BLE wearable tags', d: 'Students wear ID tags that report where they are.' },
+          { t: 'Zone gateways', d: 'Gateways detect movement between campus zones.' },
+          { t: 'Admin dashboard', d: 'One place for attendance, access and emergencies.' }
+        ] },
+        { nums: [{ n: '6', l: 'Competitors studied' }, { n: '10', l: 'Stakeholder groups' }, { n: '10', l: 'Conflict pairs' }, { n: '3', l: 'Personas' }], sm: true }
+      ] },
+      { t: 'Problem', b: [
+        { big: 'Research surfaced three operational gaps.' },
+        { cards: [
+          { t: 'Manual attendance', d: 'Roll calls and paper records made attendance inaccurate and slow.' },
+          { t: 'Poor emergency coordination', d: 'Verbal communication delayed action and blurred responsibilities.' },
+          { t: 'Fragmented access monitoring', d: 'Schools could not see who entered restricted areas, who the temporary visitors were, or how people moved across campus.' }
+        ] }
+      ] },
+      { t: 'My role', b: [
+        { p: 'I carried out the research groundwork for the product.' },
+        { ul: ['Competitor analysis', 'Stakeholder role mapping', 'Conflict matrix', 'User personas', 'Operational gaps across school systems'] }
+      ] },
+      { t: 'Research', b: [
+        { big: 'Who the system serves, and where they disagree.' },
+        { h: 'Competitor analysis' },
+        { p: 'I studied six vendors of BLE, RFID and AI-camera campus tracking: MeshTek Labs, Evoxyz, Altra Waves, InventTag (SchoolSkies), TrackRover and ClearStream. For each I mapped the product stack, how it works, what schools get, and where it falls short, then scored them on fit, accuracy, cost, integrations, privacy, scalability, support and reviews.' },
+        { cards: [
+          { t: 'Where they are strong', d: 'Scale, bundled ERP and bus tracking, and multi-technology options.' },
+          { t: 'Where they fall short', d: 'Few public accuracy or latency figures, unclear total cost, and privacy concerns with camera-based options.' }
+        ] },
+        { fig: { src: 'case/school/competitors.webp', iw: 4000, ih: 3257, w: 4000, alt: 'Competitor analysis board covering six campus tracking vendors, a vendor comparison table, key terms and a scoring matrix', cap: 'Competitor analysis: six vendors, a comparison table and a scoring matrix.' } },
+        { h: 'Stakeholder mapping' },
+        { p: 'Ten groups touch the system: school admins, parents, students, teachers, IT staff, security guards, vendors and engineers, bus fleet and drivers, regulators and data-protection officers, and the parent-teacher organisation. For each I captured goals, needs, power and interest, responsibilities, KPIs and communication channels.' },
+        { h: 'Conflict matrix' },
+        { p: 'Finding where stakeholder priorities clash was my biggest contribution. For each of ten conflict pairs I recorded what breaks, the root cause, likelihood, impact, a concrete mitigation and who owns it, then ranked the top five. Admins versus parents came first: parents want instant, detailed alerts while admins fear alert overload.' },
+        { fig: { src: 'case/school/stakeholders.webp', iw: 4000, ih: 1569, w: 4000, alt: 'Stakeholder role mapping table, a power and interest classification, and a prioritised conflict matrix', cap: 'Stakeholder role mapping, power and interest, and the conflict matrix.' } }
+      ] },
+      { t: 'Personas', b: [
+        { p: 'Three personas set the priorities for the dashboard and the alerts that reach each group.' },
+        { personas: [
+  {
+    "tone": "coral",
+    "role": "Teacher",
+    "name": "Meera Joshi",
+    "qlabel": "Tech comfort",
+    "meta": [
+      [
+        "Age",
+        "42"
+      ],
+      [
+        "Role",
+        "High school teacher"
+      ]
+    ],
+    "bio": "Moderate (comfortable with simple, reliable digital tools)",
+    "groups": [
+      {
+        "t": "Goals",
+        "i": [
+          "Save time on attendance taking and reduce errors.",
+          "Focus more on teaching, less on admin work.",
+          "Ensure student safety in class, on buses, and during outings.",
+          "Comply with government attendance rules (e.g., DigiLocker)."
+        ]
+      },
+      {
+        "t": "Pain points",
+        "i": [
+          "Manual roll-call is slow and repetitive, especially at the start of the year.",
+          "Confusion around late arrivals, early departures, and record accuracy.",
+          "Fully responsible for safety during outings, with little system support.",
+          "Bus drivers handle route changes without notifying teachers in real time.",
+          "Existing digital attendance systems are sometimes slow or confusing.",
+          "Reliance on children carrying ID cards is risky (can be lost/forgotten)."
+        ]
+      },
+      {
+        "t": "Needs / opportunities",
+        "i": [
+          "Auto-mark attendance with BLE beacons, NFC, or facial recognition at school entry.",
+          "Auto-updates to teacher app + parent notification for late arrivals/early departures.",
+          "Real-time GPS sync with buses to cut down manual follow-ups.",
+          "Group attendance tracking for outdoor events.",
+          "Simple UI with quick taps/swipes → reduces admin load, auto-generates reports."
+        ]
+      },
+      {
+        "t": "Behavioural traits",
+        "i": [
+          "Open to adopting tech if simple & reliable.",
+          "Prefers tools that save time and reduce responsibility burden.",
+          "Pragmatic: uses digital solutions only when they clearly improve efficiency."
+        ]
+      }
+    ]
+  },
+  {
+    "tone": "green",
+    "role": "Parent",
+    "name": "Priya Deshmukh",
+    "qlabel": "Tech comfort",
+    "meta": [
+      [
+        "Age",
+        "38"
+      ],
+      [
+        "Role",
+        "Parent of 2 school-going children (K–12)"
+      ]
+    ],
+    "bio": "Moderate (uses WhatsApp, school app, SMS alerts regularly)",
+    "groups": [
+      {
+        "t": "Goals",
+        "i": [
+          "Ensure children’s safety from home → bus → classroom.",
+          "Get real-time, reliable updates on transport and attendance.",
+          "Manage multiple kids under one account easily."
+        ]
+      },
+      {
+        "t": "Pain points",
+        "i": [
+          "Bus updates often delayed, passed word-of-mouth → causes stress.",
+          "No visibility into delays, alternate routes, or traffic.",
+          "No real-time monitoring of in-bus safety (bullying, misconduct).",
+          "Notifications sometimes fail → loss of trust.",
+          "Children could skip classes unnoticed.",
+          "No confirmation that child actually entered the school building after bus drop."
+        ]
+      },
+      {
+        "t": "Needs / opportunities",
+        "i": [
+          "Live Bus Dashboard with route, ETA, and delay alerts.",
+          "Bus Entry–Exit Tracking at school gates (ID/RFID).",
+          "In-bus monitoring with flagged incident alerts.",
+          "Unified Parent App → transport + academics + attendance + leave requests.",
+          "Reliable fallback → SMS alerts if app server fails."
+        ]
+      },
+      {
+        "t": "Behavioural traits",
+        "i": [
+          "Highly protective and anxious about safety.",
+          "Expects instant updates and transparency.",
+          "Will lose trust in the system if updates fail.",
+          "Values convenience (single app, multiple kids)."
+        ]
+      }
+    ]
+  },
+  {
+    "tone": "violet",
+    "role": "Engineer",
+    "name": "Shreyas Jadhav",
+    "qlabel": "Tech comfort",
+    "meta": [
+      [
+        "Age",
+        "35"
+      ],
+      [
+        "Role",
+        "IoT engineer (school infrastructure)"
+      ]
+    ],
+    "bio": "Very High (expert in IoT devices, networks, and integrations)",
+    "groups": [
+      {
+        "t": "Goals",
+        "i": [
+          "Design and maintain reliable IoT infrastructure (BLE, GPS, sensors).",
+          "Ensure seamless integration with school systems (attendance, CCTV, alerts).",
+          "Minimise system downtime and optimise performance.",
+          "Deliver scalable, future-ready solutions."
+        ]
+      },
+      {
+        "t": "Pain points",
+        "i": [
+          "Multiple devices and platforms lack standardization.",
+          "False alarms and sensor errors reduce trust in IoT.",
+          "Complex SOS workflows with little automation.",
+          "Pressure to deliver high performance under cost constraints."
+        ]
+      },
+      {
+        "t": "Needs / opportunities",
+        "i": [
+          "Unified dashboard to monitor system health and alerts.",
+          "Automated diagnostics + predictive maintenance.",
+          "Better vendor documentation and transparent SLAs.",
+          "Flexibility to configure alerts, geofences, and protocols."
+        ]
+      },
+      {
+        "t": "Behavioural traits",
+        "i": [
+          "Analytical and problem-focused.",
+          "Prefers robust, tested solutions over flashy experiments.",
+          "Works as a bridge between administrators, staff, and vendors.",
+          "Seeks efficiency: “less manual, more automated.”"
+        ]
+      }
+    ]
+  }
+] }
+      ] },
+      { t: 'What it improves', b: [
+        { ul: ['Faster attendance tracking', 'Stronger campus security', 'More transparency for parents', 'Faster emergency response', 'Less dependence on staff'] }
+      ] },
+      { t: 'Reflection', b: [
+        { p: 'This project showed me how complex system design gets, and why stakeholder relationships need to be understood before any screens are drawn.' },
+        { ul: ['Working on large service ecosystems', 'Handling complex stakeholder needs', 'Conducting deep research', 'Designing for high-pressure scenarios'] }
+      ] },
+      { t: 'Prototype', b: [
+        { link: { t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/c6Kb04w3H8Uh6TbOr4lvBZ/Admin-Portal?node-id=111-3962&viewport=29%2C-273%2C0.28&t=6aTToZ8q5TgKWUEE-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A2&show-proto-sidebar=1&page-id=0%3A1' } }
+      ] }
+    ]
+  },
+  {
+    id: 'indieink', coverImg: { card: 'case/indieink/cover-card.webp', wide: 'case/indieink/cover-wide.webp', alt: 'IndieInk homepage with an artist spotlight shown on a laptop' }, title: 'IndieInk: Handmade, Made Easy to Buy', cat: 'Brand & e-commerce · UX/UI',
+    desc: 'A brand, storefront and omnichannel experience that gives independent makers a digital home and gifters a meaningful place to shop.',
+    lead: 'A platform that connects independent artisans with conscious buyers through design, storytelling and community.',
+    meta: [['Role', 'UX, UI & visual direction'], ['Focus', 'Brand framework, personas, journey, storefront UI'], ['Tools', 'Figma']],
+    links: [{ t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/dsSUHBVlJnJeZ97H3hC8ux/IndieInk?node-id=63-157&p=f&viewport=213%2C240%2C0.12&t=tVC9DMITnfDKqEx4-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=63%3A157&page-id=17%3A2' }],
+    sections: [
+      { t: 'Overview', b: [
+        { p: 'IndieInk brings together handcrafted products, artistic expression and thoughtful design. It turns everyday objects into pieces that carry emotion, culture and individuality, for people who care about what a purchase represents.' },
+        { nums: [{ n: '7', l: 'Product categories' }, { n: '7', l: 'Channels' }, { n: '2', l: 'Gifter personas' }, { n: '6', l: 'Journey stages' }], sm: true }
+      ] },
+      { t: 'Problem', b: [
+        { big: 'Independent artisans struggle to reach people who value handmade art, and buyers have no single place to discover and gift story-driven creations.' },
+        { p: 'In a digital world dominated by mass-produced goods, makers find it hard to showcase their work authentically. Buyers, in turn, lose time hopping between small shops and social pages. IndieInk bridges the gap with a digital space for handcrafted artistry, connecting creators and conscious buyers through design, storytelling and community.' }
+      ] },
+      { t: 'Brand and service', b: [
+        { p: 'IndieInk curates indie, artisanal and Gen Z-inspired designs across everyday giftable products. It is more than a gifting brand: a space for small makers to showcase, sell and share handcrafted work that is culturally rooted yet modern, and designed to feel personal, aesthetic and expressive.' },
+        { cards: [
+          { t: 'Stationery', d: 'Hand-illustrated notebooks, block-printed journals, indie stickers, postcards and artisanal bookmarks.' },
+          { t: 'Accessories', d: 'Tote bags, watches, enamel pins, keychains with desi-genz motifs and collectible charms.' },
+          { t: 'Home & lifestyle', d: 'Artisanal mugs and bowls, hand-painted coasters, wall art, scented candles and boho décor.' },
+          { t: 'Self-care & scent', d: 'Niche indie perfumes, travel-sized fragrance oils and mood-based candle sets.' },
+          { t: 'Gift stationery', d: 'Message and greeting cards, and DIY gift tags with illustrations from Indian street and pop culture.' },
+          { t: 'Packaging & gift boxes', d: 'Customisable gift boxes, reusable indie wrapping and curated bundles.' },
+          { t: 'Seasonal editions', d: 'Diwali boxes with artisanal diyas, Holi-inspired stationery kits and Rakhi bundles with indie bracelets.' }
+        ] }
+      ] },
+      { t: 'Brand framework', b: [
+        { kv: [
+          ['Domain', 'Lifestyle & gifting: stationery, home, accessories, personal care'],
+          ['Business type', 'Omnichannel retail: e-commerce, studio stores, pop-ups at flea markets and festivals'],
+          ['Base', 'India, with an urban indie spirit and designs inspired by Indian crafts, youth culture and Gen Z aesthetics'],
+          ['Essence', 'A place where artisans, designers and dreamers share their craft, giving handmade stories a digital home']
+        ] }
+      ] },
+      { t: 'SWOT', b: [
+        { themes: [
+          { t: 'Strengths', i: ['Bridges traditional Indian craft and modern Gen Z aesthetics', 'A hybrid identity that stands out from mass gifting brands', 'Range that covers many gifting occasions', 'Online reach, studio-store experience and pop-up community', 'Strong recall across digital and physical touchpoints'] },
+          { t: 'Weaknesses', i: ['Competing with Chumbak and The Souled Store needs heavy marketing', 'Artisan-driven pricing runs higher', 'Inconsistent artisan supply hurts scale at festival peaks', 'Gen Z visual language needs constant refreshing'] },
+          { t: 'Opportunities', i: ['A growing gifting culture', 'Collaborations with indie artists and influencers', 'Global indie appeal, including Etsy-like buyers and diaspora youth', 'Festival and seasonal editions', 'Pop-culture integration'] },
+          { t: 'Threats', i: ['Competition from Chumbak, The Postbox and other online gifting platforms', 'Risk of imitation', 'Economic slowdowns', 'Shifting Gen Z trends'] }
+        ] }
+      ] },
+      { t: 'Channels', b: [
+        { cards: [
+          { t: 'Own e-commerce site', d: 'The main storefront, with control over branding, data and bundles.' },
+          { t: 'Offline pop-ups', d: 'Flea markets, college fests, and café or bookstore collaborations.' },
+          { t: 'Instagram & Pinterest', d: 'Reels for gifting hacks and artist collabs. Pinterest for gifting inspiration.' },
+          { t: 'Influencer collabs', d: 'Micro-influencers in journaling, lifestyle and fashion, plus campus creators.' },
+          { t: 'Artist collaborations', d: 'Co-designed drops that reach each artist’s audience.' },
+          { t: 'Boutique & lifestyle stores', d: 'Selected indie bookstores, cafés and concept shops.' },
+          { t: 'Workshops & events', d: 'Zine-making, journaling and candle-making workshops.' }
+        ] }
+      ] },
+      { t: 'User personas', b: [
+        { p: 'Two people shaped the design: one who hunts for handmade pieces, and one who gifts only when it matters.' },
+        { personas: [
+          { tone: 'coral', role: 'Persona 1', name: 'Meera', qlabel: 'Bio',
+            bio: 'The seeker of meaningful things. Has a soft spot for things that tell a story, like handmade notebooks, ceramic cups and block-printed scarves. Hunts through local markets and Instagram thrift pages for pieces that feel “made with heart.”',
+            meta: [['Age', '22'], ['Occupation', 'Design student'], ['Location', 'Pune, India']],
+            groups: [
+              { t: 'Goals & motivations', i: ['Own things that reflect her individuality and creative soul', 'Find meaningful handcrafted products without the overwhelm of many small shops', 'Support local artisans'] },
+              { t: 'Behaviour', i: ['Spends hours on Pinterest for art, journaling and home décor inspiration', 'Chooses gifts that feel poetic, like handwritten letters or artisanal candles'] },
+              { t: 'Pain points', i: ['Finds mass-produced items soulless and repetitive', 'Unsure where to buy high-quality handmade products'] }
+            ] },
+          { tone: 'amber', role: 'Persona 2', name: 'Arnav', qlabel: 'Bio',
+            bio: 'The thoughtful occasional gifter. Not a frequent gifter, but when he does, he wants it to matter. Likes small aesthetic gestures, like a custom journal for a friend who writes or a handmade keychain for his partner.',
+            meta: [['Age', '24'], ['Occupation', 'Marketing intern'], ['Location', 'Bangalore, India']],
+            groups: [
+              { t: 'Goals & motivations', i: ['Feel connected to what he gifts, knowing it supports real creators', 'Gift items that feel personal and creative, not generic or overdone'] },
+              { t: 'Behaviour', i: ['Shops only when a special occasion comes up', 'Looks for gifts that are unique but within a reasonable price range'] },
+              { t: 'Pain points', i: ['Finds gifting stressful and time-consuming', 'Wishes for one platform that curates simple, meaningful gift ideas'] }
+            ] }
+        ] }
+      ] },
+      { t: 'User journey', b: [
+        { p: 'Meera, 22, discovers IndieInk through Instagram Reels and orders a handcrafted diary as a gift. She expects a smooth, aesthetic and meaningful shopping experience that feels personal and expressive.' },
+        { fig: { src: 'case/indieink/journey.webp', iw: 3600, ih: 2025, w: 3000, alt: 'User journey map for Meera across six stages: Discover, Explore, Choose, Purchase, Delivery and unboxing, and Post-purchase and community, with touchpoints, actions, pain points, emotions and opportunities', cap: 'Journey map: Meera, from an Instagram reel to unboxing and community' } }
+      ] },
+      { t: 'Information architecture', b: [
+        { p: 'Five top-level destinations keep the storefront easy to scan: Home, Gift Store, Artists’ Collab, About Us and Contact Us, each with focused sub-sections.' },
+        { fig: { src: 'case/indieink/ia.webp', iw: 3200, ih: 1800, w: 2600, alt: 'Information architecture diagram: global navigation branching into Home, Gift Store, Artists Collab, About Us and Contact Us with their sub-sections', cap: 'Site map: global navigation and its sub-sections' } }
+      ] },
+      { t: 'Visual identity', b: [
+        { p: 'The identity pairs earthy warmth with an editorial voice, so the products can feel handmade and the interface can stay calm.' },
+        { swatches: [
+          { n: 'Crimson Clay', h: '#B02A30', r: 'Primary', d: 'Deep, earthy red with the warmth of terracotta and the pulse of handmade art.' },
+          { n: 'Whisper Sand', h: '#FFF9E5', r: 'Secondary', d: 'Soft sunlit cream. Airy, gentle and open.' },
+          { n: 'Golden Husk', h: '#EDDDC5', r: 'Accent', d: 'Muted golden beige, inspired by dried palm leaves and old paper.' }
+        ] },
+        { kv: [
+          ['Primary type', 'DM Serif Display for headlines, quotes, hero text and product titles. Artistic, editorial and timeless.'],
+          ['Secondary type', 'SF Pro for body copy, navigation, descriptions and buttons. Balanced and modern.'],
+          ['Voice', '“Crafted by hand, carried by heart.”']
+        ] },
+        { fig: { src: 'case/indieink/moodboard.webp', iw: 2400, ih: 1350, w: 2400, alt: 'IndieInk moodboard of handmade art, paper, ceramics and warm earthy textures', cap: 'Moodboard' } },
+        { fig: { src: 'case/indieink/identity.webp', iw: 2400, ih: 1350, w: 2400, alt: 'IndieInk logo with elephant motif and paisley pattern on a brand board', cap: 'Logo and pattern board' } }
+      ] },
+      { t: 'Experience', b: [
+        { p: 'The identity carries from the storefront to the parcel, the feed and the pop-up stall.' },
+        { fig: { src: 'case/indieink/website.webp', iw: 2400, ih: 1350, w: 2400, alt: 'IndieInk homepage on a laptop with an artist spotlight hero and navigation for Home, Gift Store, Artists Collab, About Us and Contact Us', cap: 'Homepage: artist spotlight' } },
+        { fig: { src: 'case/indieink/giftbox.webp', iw: 2142, ih: 1432, w: 2142, alt: 'IndieInk gift box held in hands: cream lid with the paisley pattern, logo and tagline, tied with a dark velvet ribbon', cap: 'Gift box' } },
+        { fig: { src: 'case/indieink/tag.webp', iw: 1356, ih: 1430, w: 1356, alt: 'IndieInk gift tag with the logo and paisley pattern on a red wrapped box', cap: 'Gift tag' } },
+        { fig: { src: 'case/indieink/social.webp', iw: 2400, ih: 1350, w: 2400, alt: 'Three phones showing the IndieInk Instagram reel for the Ink Meets Soul art meetup and feed posts in crimson, yellow and photo styles', cap: 'Instagram reel and posts' } },
+        { fig: { src: 'case/indieink/popups.webp', iw: 2536, ih: 1036, w: 2536, alt: 'IndieInk crimson poster on a bus shelter and a round shop sign with the logo', cap: 'Offline pop-up: bus-shelter poster and shop sign' } }
+      ] },
+      { t: 'Prototype', b: [
+        { link: { t: 'Open Figma Prototype', u: 'https://www.figma.com/proto/dsSUHBVlJnJeZ97H3hC8ux/IndieInk?node-id=63-157&p=f&viewport=213%2C240%2C0.12&t=tVC9DMITnfDKqEx4-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=63%3A157&page-id=17%3A2' } }
+      ] }
+    ]
+  }
+];
+
+/* ---------- helpers ---------- */
+function esc(u) { return String(u).replace(/&/g, '&amp;'); }
+function val(v) { return v.charAt(0) === '[' ? '<span class="ph">' + v + '</span>' : v; }
+function byId(id) { for (var i = 0; i < projects.length; i++) if (projects[i].id === id) return i; return -1; }
+
+function shotHtml(s, r) {
+  var inner = s.src ? '<img src="' + esc(s.src) + '" alt="' + s.cap + '">' : 'Replace with image';
+  return '<figure class="shot"><div class="frame" style="aspect-ratio:' + (s.r || r) + '">' + inner + '</div><figcaption>' + s.cap + '</figcaption></figure>';
+}
+
+function isMobile() { return window.matchMedia('(max-width: 820px)').matches; }
+
+function figHtml(f) {
+  var z = f.w ? '<button class="zoom" type="button" aria-pressed="false">' + (isMobile() ? 'Tap to zoom' : 'Click to zoom') + '</button>' : '';
+  return '<figure class="fig" style="--w:' + (f.w || 0) + 'px">' + z + '<div class="pan"><img src="' + esc(f.src) + '" alt="' + f.alt + '" width="' + f.iw + '" height="' + f.ih + '" loading="lazy"></div><figcaption>' + f.cap + '</figcaption></figure>';
+}
+
+function personaItems(a) {
+  return '<ul>' + a.map(function (x) {
+    if (typeof x === 'string') return '<li>' + x + '</li>';
+    if (typeof x[1] === 'string') return '<li><b>' + x[0] + ':</b> ' + x[1] + '</li>';
+    return '<li><b>' + x[0] + '</b>' + (x[1] && x[1].length ? personaItems(x[1]) : '') + '</li>';
+  }).join('') + '</ul>';
+}
+
+function personaHtml(p) {
+  return '<article class="persona ' + (p.tone || '') + '"><div class="phead"><span class="pav" aria-hidden="true">' + p.name.charAt(0) + '</span><div><span class="mono">' + p.role + '</span><h4 class="pname">' + p.name + '</h4></div></div>' +
+    '<dl class="pmeta">' + p.meta.map(function (m) { return '<div><dt>' + m[0] + '</dt><dd>' + m[1] + '</dd></div>'; }).join('') + '</dl>' +
+    '<blockquote class="pq"><span class="mono">' + (p.qlabel || 'Mindset') + '</span><p' + (p.bio ? ' class="bio"' : '') + '>' + (p.bio ? p.bio : '“' + p.quote + '”') + '</p></blockquote>' +
+    '<div class="pcols' + (p.groups.length === 4 ? ' g4' : '') + '">' + p.groups.map(function (g) { return '<section class="pg' + (g.num ? ' num' : '') + '"><h5>' + g.t + '</h5>' + personaItems(g.i) + '</section>'; }).join('') + '</div>' +
+    (p.insight ? '<div class="pins"><span class="mono">Key insight</span><p>' + p.insight + '</p></div>' : '<div style="height:1.3rem"></div>') + '</article>';
+}
+
+function block(b) {
+  var o = '';
+  if (b.h) o += '<h3 class="sub">' + b.h + '</h3>';
+  if (b.big) o += '<p class="big">' + val(b.big) + '</p>';
+  if (b.p) o += '<p>' + b.p + '</p>';
+  if (b.ul) o += '<ul class="list">' + b.ul.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>';
+  if (b.cards) o += '<div class="mini">' + b.cards.map(function (c) { return '<div><h4>' + c.t + '</h4><p>' + c.d + '</p></div>'; }).join('') + '</div>';
+  if (b.nums) o += '<div class="nums' + (b.sm ? ' sm' : '') + '">' + b.nums.map(function (c) { return '<div><b>' + c.n + '</b><span>' + c.l + '</span></div>'; }).join('') + '</div>';
+  if (b.kv) o += '<dl class="kv">' + b.kv.map(function (c) { return '<dt>' + c[0] + '</dt><dd>' + c[1] + '</dd>'; }).join('') + '</dl>';
+  if (b.shots) o += '<div class="shots" style="--n:' + (b.n || 2) + '">' + b.shots.map(function (s) { return shotHtml(s, b.r || '4/3'); }).join('') + '</div>';
+  if (b.swatches) o += '<div class="swatches">' + b.swatches.map(function (c) { return '<div><span class="sw" style="background:' + c.h + '"></span><span class="mono">' + c.r + '</span><h4>' + c.n + '</h4><code>' + c.h + '</code><p>' + c.d + '</p></div>'; }).join('') + '</div>'; 
+  if (b.fig) o += figHtml(b.fig);
+  if (b.personas) o += '<div class="people-stack">' + b.personas.map(personaHtml).join('') + '</div>';
+  if (b.themes) o += '<div class="mini two">' + b.themes.map(function (c) { return '<div><h4>' + c.t + '</h4><ul class="tiny">' + c.i.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>'; }).join('') + '</div>';
+  if (b.people) o += '<div class="people">' + b.people.map(function (c) { return '<div class="person"><span class="seg">' + c.seg + '</span><h4>' + c.name + '</h4><p class="who">' + c.who + '</p><blockquote>“' + c.q + '”</blockquote><ul>' + c.needs.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul><p class="fr">' + c.fr + '</p></div>'; }).join('') + '</div>';
+  if (b.link) o += '<div class="links-row" style="margin-top:0"><a class="btn solid" href="' + esc(b.link.u) + '" target="_blank" rel="noopener">' + b.link.t + ' ↗</a></div>';
+  if (b.prompt) o += '<div class="prompt"><b>Edit note</b>' + b.prompt.replace(/^Add:\s*/, '') + '</div>';
+  return o;
+}
+
+/* ---------- views ---------- */
+function header(isHome) {
+  return '<header class="top"><a class="brand" href="#home">Rahi Waikar</a><nav class="main" aria-label="Main">' +
+    '<a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>' +
+    '<a class="hide-s" href="' + RESUME + '" target="_blank" rel="noopener">Resume</a>' +
+    '<button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle light and dark theme"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2a6 6 0 0 0 0 12z" fill="currentColor"/></svg></button></nav></header>';
+}
+
+function card(p) {
+  return '<a class="card" href="#' + p.id + '"><span class="cover">' + imgCover(p, 'card') + '</span>' +
+    '<span class="meta"><span class="mono">' + p.cat + '</span>' + (p.draft ? '<span class="chip">Draft</span>' : '') + '</span>' +
+    '<h3>' + p.title + '</h3><p>' + p.desc + '</p><span class="go">View case study →</span></a>';
+}
+
+var STAGES = [
+  ["<svg viewBox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"M20 20l-4.2-4.2\"/></svg>", "Discover", "Listen first. Learn what people actually do and need.", ["User interviews", "Secondary research", "Competitor analysis"]],
+  ["<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/></svg>", "Define", "Turn raw notes into patterns, people and a sharp problem.", ["User personas", "Empathy mapping", "Affinity mapping", "Systems thinking"]],
+  ["<svg viewBox=\"0 0 24 24\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"5\" rx=\"1.2\"/><rect x=\"3\" y=\"16\" width=\"6\" height=\"5\" rx=\"1.2\"/><rect x=\"15\" y=\"16\" width=\"6\" height=\"5\" rx=\"1.2\"/><path d=\"M12 8v4M6 16v-4h12v4\"/></svg>", "Structure", "Map how everything connects before drawing a screen.", ["Information architecture", "User flows", "Feature prioritisation"]],
+  ["<svg viewBox=\"0 0 24 24\"><rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"3\"/><path d=\"M3.5 9h17M9 9v11.5\"/></svg>", "Design", "Give the structure a shape people can click and judge.", ["Wireframing", "Prototyping", "Design systems"]],
+  ["<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M7.8 12.4l3 3 5.6-6.2\"/></svg>", "Test", "Put it in front of users and see where it breaks.", ["Usability testing"]],
+];
+
+function imgCover(p, kind) {
+  if (!p.coverImg) return covers[p.id === 'rsa-app' ? 'rsa' : p.id === 'school-safety' ? 'school' : p.id];
+  return '<img src="' + esc(p.coverImg[kind]) + '" alt="' + p.coverImg.alt + '" width="' + (kind === 'card' ? 1600 : 2400) + '" height="' + (kind === 'card' ? 1200 : 1200) + '">';
+}
+
+function coverFor(p) {
+  if (!p.coverImg) return covers[p.id === 'rsa-app' ? 'rsa' : p.id === 'school-safety' ? 'school' : p.id];
+  return '<picture><source media="(max-width: 820px)" srcset="' + esc(p.coverImg.card) + '"><img src="' + esc(p.coverImg.wide) + '" alt="' + p.coverImg.alt + '" width="2400" height="1200"></picture>';
+}
+
+function home() {
+  return header(true) +
+  '<main>' +
+  '<section class="hero" id="home"><span class="mono">UX Designer · Portfolio</span>' +
+  '<h1>Designing the <span class="space" id="space"><span class="dot" id="dot"></span><span class="w">space</span></span> between <span class="hl" style="--hb:var(--pe)">humans</span> &amp; screens.</h1>' +
+  '<p class="sub">I turn messy problems into clear, human products, from the first interview to the final screen.</p>' +
+  '<div class="cta"><a class="btn solid" href="#work">View work</a><a class="btn ghost" href="#contact">Get in touch</a></div>' +
+  '<div class="tags"><span class="mono">Research</span><span class="mono">Strategy</span><span class="mono">Information architecture</span><span class="mono">UI design</span><span class="mono">Prototyping</span></div>' +
+  '<div class="board"><span class="arch"><span class="in"><img src="photo/rahi.jpg" alt="Portrait of Rahi Waikar" width="684" height="855" loading="eager"></span></span><span class="stk s1" aria-hidden="true">chaos → clarity</span><span class="stk s2" aria-hidden="true">always curious</span><span class="stk s3" aria-hidden="true">listening first</span><span class="stk s4" aria-hidden="true">purposeful screens</span><span class="stk s5" aria-hidden="true">human-first</span><span class="note" aria-hidden="true">psst… drag the stickers!</span></div></section>' +
+  '<section class="block" id="work"><div class="head"><h2 class="title"><span class="hl">Selected work</span></h2><span class="mono">' + projects.length + ' case studies</span></div><div class="grid">' + projects.map(card).join('') + '</div></section>' +
+  '<section class="block" id="skills"><div class="head"><h2 class="title"><span class="hl">How I work</span></h2><span class="mono">Five moves, one loop</span></div>' +
+  '<p class="how-intro">I don’t jump to screens. Every project walks the same path, from listening to shipping, and loops back until no gap is left.</p>' +
+  '<ol class="flow">' + STAGES.map(function (t, n) {
+    return '<li class="stage" style="--i:' + n + '"><span class="node" aria-hidden="true">' + t[0] + '</span><div class="scard"><span class="snum">0' + (n + 1) + '</span><h3>' + t[1] + '</h3><p>' + t[2] + '</p><ul class="sk">' + t[3].map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div></li>';
+  }).join('') + '</ol>' +
+  '<p class="loop"><i aria-hidden="true">↺</i><span>Test findings flow back into research, and I keep going until the journey has no gaps.</span></p>' +
+  '<div class="mind"><div><span class="mono">Mindset</span><h3>Working with people</h3></div><div class="mchips"><span>Collaborative teamwork</span><span>Handling constructive feedback</span><span>Strategic problem-solving</span><span>Empathetic communication</span><span>Active listening</span></div></div>' +
+  '<div class="tools"><span class="mono" style="margin-right:.5rem">Tools</span><span class="pill">Figma</span><span class="pill">Figma AI</span><span class="pill">FigJam</span><span class="pill">Miro</span><span class="pill">Framer</span><span class="pill">Claude</span><span class="pill">ChatGPT</span><span class="pill">HTML · CSS · JavaScript</span></div>' +
+  '</section>' +
+  '<section class="block" id="about"><div class="about"><div class="pwrap"><div class="portrait"><img src="photo/rahi.jpg" alt="Portrait of Rahi Waikar smiling at the camera" loading="lazy"></div><span class="scribble" aria-hidden="true">↑ that’s me!</span></div><div class="txt"><span class="mono">About</span><p class="big" style="margin-top:.75rem">I like taking an idea from <span class="hl">chaos to clarity</span>.</p>' +
+  '<p>My path into UX started with curiosity about how thoughtful design can improve everyday experiences. I enjoy the whole process: starting from scratch with research, user interviews and secondary research, then thinking through systems, finding gaps and building solutions that make sense.</p>' +
+  '<p>What excites me most is turning insights into structured flows, intuitive interfaces and final screens that feel purposeful. I keep digging until no gap is left in the user journey.</p>' +
+  '<p>For me, design is not only how things look. It is making experiences feel effortless and intentional.</p>' +
+  '<div class="cta" style="margin-top:1.5rem"><a class="btn solid" href="' + RESUME + '" target="_blank" rel="noopener">View my resume ↗</a></div></div></div></section>' +
+  '<section class="block contact" id="contact"><span class="scribble" aria-hidden="true">say hi!</span><span class="mono">Contact</span><h2 style="margin-top:.75rem">Let’s work on something <span class="hl">together</span>.</h2>' +
+  '<div class="mail"><a class="addr" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=' + EMAIL + '" target="_blank" rel="noopener" title="Write to me in Gmail">' + EMAIL + ' ↗</a><a class="btn solid" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=' + EMAIL + '" target="_blank" rel="noopener">Open in Gmail ↗</a></div>' +
+  '<div class="links"><a class="btn ghost" href="' + LINKEDIN + '" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn ghost" href="' + RESUME + '" target="_blank" rel="noopener">Resume ↗</a></div></section>' +
+  '</main><footer class="foot"><span class="mono">© Rahi Waikar</span><a class="mono" href="#home">Back to top ↑</a></footer>';
+}
+
+function casePage(i) {
+  var p = projects[i];
+  var nx = projects[(i + 1) % projects.length];
+  var meta = '<dl class="facts-row">' + p.meta.map(function (m) { return '<div><dt class="mono">' + m[0] + '</dt><dd>' + val(m[1]) + '</dd></div>'; }).join('') + '</dl>';
+  var links = p.links.length ? '<div class="links-row">' + p.links.map(function (l) { return '<a class="btn solid" href="' + esc(l.u) + '" target="_blank" rel="noopener">' + l.t + ' ↗</a>'; }).join('') + '</div>' : '';
+  var banner = p.draft ? '<div class="draft-banner">Draft case study. Replace the dashed edit notes and bracketed text with your own content, then add your screens in the image slots.</div>' : '';
+  return header(false) +
+  '<main><a class="back" href="#work">← All work</a>' +
+  '<div class="case-head"><span class="mono">' + p.cat + '</span><h1>' + p.title + '</h1><p class="lead">' + val(p.lead) + '</p>' + links + meta + banner +
+  '<div class="case-cover" aria-hidden="true">' + coverFor(p) + '</div></div>' +
+  p.sections.map(function (s) { return '<section class="sec"><h2>' + s.t + '</h2><div class="body">' + s.b.map(block).join('') + '</div></section>'; }).join('') +
+  '<a class="next" href="#' + nx.id + '"><span class="mono">Next case study</span><p class="t">' + nx.title + ' →</p></a></main>' +
+  '<footer class="foot"><span class="mono">© Rahi Waikar</span><a class="mono" href="#work">All work</a></footer>';
+}
+
+/* ---------- router ---------- */
+var app = document.getElementById('app');
+var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var homeSections = { home: 1, work: 1, skills: 1, about: 1, contact: 1 };
+var current = '';
+
+function bindHome() {
+  var space = document.getElementById('space'), dot = document.getElementById('dot');
+  if (space && dot && !reduce) {
+    window.onpointermove = function (e) {
+      if (current !== 'home') return;
+      var r = space.getBoundingClientRect();
+      var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+      var mx = Math.max(0, r.width / 2 - dot.offsetWidth * 0.9 - 4);
+      var my = Math.max(0, r.height / 2 - dot.offsetHeight * 0.9 - 4);
+      var dx = Math.max(-1, Math.min(1, (e.clientX - cx) / (window.innerWidth / 2))) * mx;
+      var dy = Math.max(-1, Math.min(1, (e.clientY - cy) / (window.innerHeight / 2))) * my;
+      dot.style.transform = 'translate(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px)';
+    };
+  } else { window.onpointermove = null; }
+  var board = document.querySelector('.board'), zi = 5;
+  if (board) Array.prototype.forEach.call(board.querySelectorAll('.stk'), function (el) {
+    el.addEventListener('pointerdown', function (e) {
+      if (getComputedStyle(el).position !== 'absolute') return;
+      e.preventDefault();
+      try { el.setPointerCapture(e.pointerId); } catch (x) {}
+      var b = board.getBoundingClientRect(), r = el.getBoundingClientRect();
+      var ox = e.clientX - r.left, oy = e.clientY - r.top;
+      el.style.zIndex = ++zi; el.classList.add('drag');
+      var mv = function (ev) {
+        var x = Math.max(-50, Math.min(b.width - r.width + 50, ev.clientX - b.left - ox));
+        var y = Math.max(0, Math.min(b.height - r.height, ev.clientY - b.top - oy));
+        el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.right = 'auto'; el.style.bottom = 'auto';
+      };
+      var up = function () { el.classList.remove('drag'); el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up); el.removeEventListener('pointercancel', up); };
+      el.addEventListener('pointermove', mv); el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+    });
+  });
+  var fl = document.querySelector('.flow');
+  if (fl && !reduce && 'IntersectionObserver' in window) {
+    fl.classList.add('pre');
+    var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { fl.classList.add('in'); io.disconnect(); } }, { threshold: 0.2 });
+    io.observe(fl);
+  }
+}
+function selectAddr() {
+  var a = document.querySelector('.addr');
+  if (!a) return;
+  var rg = document.createRange(); rg.selectNodeContents(a);
+  var s = window.getSelection(); s.removeAllRanges(); s.addRange(rg);
+}
+var lbEl = null;
+function closeLightbox() {
+  if (!lbEl) return;
+  lbEl.parentNode.removeChild(lbEl); lbEl = null;
+  document.body.style.overflow = '';
+}
+function openLightbox(fig) {
+  var img = fig.querySelector('.pan img'); if (!img) return;
+  var w = fig.style.getPropertyValue('--w') || '1400px';
+  closeLightbox();
+  lbEl = document.createElement('div');
+  lbEl.className = 'lb'; lbEl.setAttribute('role', 'dialog'); lbEl.setAttribute('aria-modal', 'true');
+  lbEl.innerHTML = '<div class="bar"><span>' + (isMobile() ? 'Scroll or pinch to zoom' : 'Click the image to switch between fit and actual size') + '</span><button type="button" id="lbClose">Close</button></div><div class="sc"><img alt="" class="' + (isMobile() ? '' : 'fit') + '" style="--w:' + w + '"></div>';
+  var im = lbEl.querySelector('img'); im.src = img.getAttribute('src'); im.alt = img.alt;
+  document.body.appendChild(lbEl);
+  document.body.style.overflow = 'hidden';
+  lbEl.querySelector('#lbClose').onclick = closeLightbox;
+  if (!isMobile()) im.onclick = function () { im.classList.toggle('fit'); };
+  var box = lbEl, scEl = box.querySelector('.sc'); box.onclick = function (e) { if (e.target === scEl) closeLightbox(); };
+  lbEl.querySelector('#lbClose').focus();
+}
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLightbox(); });
+window.addEventListener('hashchange', closeLightbox);
+function bindCommon() {
+  app.onclick = function (e) {
+    var t = e.target && e.target.closest ? e.target : null;
+    var z = t ? t.closest('.zoom') : null;
+    if (!z && t) {
+      var im = t.closest('.fig .pan img');
+      if (im && im.closest('.fig').querySelector('.zoom')) z = im.closest('.fig').querySelector('.zoom');
+    }
+    if (!z) return;
+    openLightbox(z.parentNode);
+  };
+  var tb = document.getElementById('themeBtn');
+  if (tb) tb.onclick = function () {
+    var root = document.documentElement;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    tb.classList.toggle('spin');
+    try { localStorage.setItem('rw-theme', next); } catch (e) {}
+  };
+}
+
+
+/* ---------- micro-interactions ---------- */
+var io = null, progEl = null, progBound = false;
+function countUp(el) {
+  var t = el.textContent.trim();
+  if (!/^\d{1,3}$/.test(t) || reduce) return;
+  var n = parseInt(t, 10), t0 = null;
+  function step(ts) { if (t0 === null) t0 = ts; var k = Math.min(1, (ts - t0) / 700); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); else el.textContent = String(n); }
+  el.textContent = '0'; requestAnimationFrame(step);
+}
+function enhance(isCase) {
+  try {
+    if (io) { io.disconnect(); io = null; }
+    var root = document.documentElement;
+    if (!reduce && typeof IntersectionObserver !== 'undefined') {
+      root.classList.add('rv-on');
+      io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          e.target.classList.add('in'); io.unobserve(e.target);
+          var nb = e.target.querySelectorAll ? e.target.querySelectorAll('.nums b') : [];
+          for (var i = 0; i < nb.length; i++) countUp(nb[i]);
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+      var sel = isCase ? '.sec .body > *' : 'section.block .grid .card, section.block .about, section.block.contact';
+      var list = app.querySelectorAll(sel);
+      for (var i = 0; i < list.length; i++) { list[i].classList.add('rv'); list[i].style.setProperty('--d', (isCase ? 0 : (i % 2) * 90) + 'ms'); io.observe(list[i]); }
+    }
+    if (isCase && !reduce) {
+      if (!progEl) { progEl = document.createElement('div'); progEl.id = 'prog'; progEl.setAttribute('aria-hidden', 'true'); }
+      if (!progEl.parentNode) document.body.appendChild(progEl);
+      if (!progBound) { progBound = true; var tick = false; window.addEventListener('scroll', function () { if (tick || !progEl || !progEl.parentNode) return; tick = true; requestAnimationFrame(function () { tick = false; var h = document.documentElement.scrollHeight - innerHeight; progEl.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, scrollY / h) : 0) + ')'; }); }, { passive: true }); }
+      progEl.style.transform = 'scaleX(0)';
+    } else if (progEl && progEl.parentNode) { progEl.parentNode.removeChild(progEl); }
+  } catch (err) {}
+}
+
+function route() {
+  var h = (location.hash || '#home').slice(1);
+  var idx = byId(h);
+  if (idx >= 0) {
+    if (current !== h) { app.innerHTML = casePage(idx); current = h; bindCommon(); window.onpointermove = null; enhance(true); }
+    window.scrollTo(0, 0);
+  } else {
+    var id = homeSections[h] ? h : 'home';
+    if (current !== 'home') { app.innerHTML = home(); current = 'home'; bindCommon(); bindHome(); enhance(false); }
+    var el = document.getElementById(id);
+    if (id === 'home') window.scrollTo(0, 0); else if (el) el.scrollIntoView();
+  }
+}
+window.addEventListener('hashchange', route);
+
+/* theme + notes */
+try { var t = localStorage.getItem('rw-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+route();
+</script>
+
+</body></html>
